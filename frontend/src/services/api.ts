@@ -198,3 +198,23 @@ export async function fetchAuctionTeam(teamName: string): Promise<import('../typ
   if (!res.ok) throw new Error(`Failed to fetch auction profile for ${teamName}`);
   return res.json();
 }
+
+export async function simulateTrade(payload: import('../types').TradeSimulationRequest): Promise<import('../types').TradeSimulationResponse> {
+  const res = await apiFetch(`${API_BASE}/auction/simulate-trade`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+  if (!res.ok) throw new Error('Failed to simulate franchise trade');
+  return res.json();
+}
+
+export async function evaluateBid(payload: import('../types').BidEvaluationRequest): Promise<import('../types').BidEvaluationResponse> {
+  const res = await apiFetch(`${API_BASE}/auction/evaluate-bid`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+  if (!res.ok) throw new Error('Failed to evaluate player auction bid');
+  return res.json();
+}

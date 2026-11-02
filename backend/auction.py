@@ -2,8 +2,22 @@
 Empirical Auction & Squad Intelligence Engine
 100% computed from real SQLite ball-by-ball deliveries and match records.
 """
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional
 from backend.db import execute_query
+
+_PLAYER_FULL_NAME_CACHE: Dict[str, str] = {}
+
+def get_player_full_name(name: str) -> str:
+    global _PLAYER_FULL_NAME_CACHE
+    if not _PLAYER_FULL_NAME_CACHE:
+        try:
+            rows = execute_query("SELECT display_name, full_name FROM players WHERE full_name IS NOT NULL")
+            for r in rows:
+                if r.get("display_name") and r.get("full_name"):
+                    _PLAYER_FULL_NAME_CACHE[r["display_name"]] = r["full_name"]
+        except Exception:
+            pass
+    return _PLAYER_FULL_NAME_CACHE.get(name, name)
 
 # Official IPL Auction / Retention Records for Active IPL Franchises
 FRANCHISE_METADATA = {
@@ -523,6 +537,7 @@ def get_franchise_auction_profile(team_name: str) -> Dict[str, Any]:
 
         enriched_squad.append({
             "player": pname,
+            "full_name": p.get("full_name") or get_player_full_name(pname),
             "role": p["role"],
             "is_overseas": bool(p["overseas"]),
             "price_cr": cost,
@@ -592,6 +607,14 @@ def get_franchise_auction_profile(team_name: str) -> Dict[str, Any]:
     bench = [p for p in enriched_squad if p not in xi_sorted]
     impact_sub = bench[0] if bench else None
 
+    # Enrich recommended trades with target full names
+    enriched_trades = []
+    for t in meta.get("recommended_trades", []):
+        enriched_trades.append({
+            **t,
+            "target_full_name": get_player_full_name(t.get("target", ""))
+        })
+
     return {
         "team_info": {
             "name": team_name,
@@ -613,7 +636,7 @@ def get_franchise_auction_profile(team_name: str) -> Dict[str, Any]:
         "optimal_playing_xi": xi_sorted,
         "impact_player_sub": impact_sub,
         "team_deficits": meta["team_deficits"],
-        "recommended_trades": meta["recommended_trades"],
+        "recommended_trades": enriched_trades,
         "valuation_formula": {
             "formula_name": "Empirical Price-to-Performance Equating Formula (PVM)",
             "impact_equation": "Impact Score = (Runs × 1.0) + (Sixes × 2.5) + (Wickets × 28.0) + (POM Awards × 40.0) + (Death Wkts × 12.0) + Phase Bonuses",
@@ -641,3 +664,125 @@ def list_all_franchises():
         }
         for k, v in FRANCHISE_METADATA.items()
     ]
+
+def simulate_franchise_trade(team_name: str, give_player: str, get_player: str, cash_adjustment_cr: float = 0.0) -> Dict[str, Any]:
+    prof = get_franchise_auction_profile(team_name)
+    squad = prof["squad"]
+    give_p = next((p for p in squad if p["player"].lower() == give_player.lower() or p.get("full_name", "").lower() == give_player.lower()), None)
+    
+    target_stats = compute_player_empirical_forte(get_player)
+    get_full_name = get_player_full_name(get_player)
+    
+    runs = target_stats["runs"]
+    sr = target_stats["strike_rate"]
+    sixes = target_stats["sixes"]
+    fours = target_stats["fours"]
+    wkts = target_stats["wickets"]
+    econ = target_stats["economy"]
+    pom = target_stats["pom_awards"]
+    death_wkts = target_stats["death_wkts"]
+    
+    impact = (runs * 1.0) + (sixes * 2.5) + (wkts * 28.0) + (pom * 40.0) + (death_wkts * 12.0)
+    if sr >= 150.0 and runs >= 1500:
+        impact += 120.0
+    if econ > 0 and econ <= 7.8 and wkts >= 40:
+        impact += 140.0
+        
+    fair_val = round(max(0.75, min(27.0, 1.0 + (impact / 450.0) * 1.15)), 2)
+    give_cost = give_p["price_cr"] if give_p else 5.0
+    give_impact = give_p["impact_score"] if give_p else 300.0
+    
+    net_purse_delta = give_cost - (fair_val + cash_adjustment_cr)
+    current_purse = prof["team_info"]["remaining_purse_cr"]
+    new_purse = round(current_purse + net_purse_delta, 2)
+    impact_delta = round(impact - give_impact, 1)
+    
+    return {
+        "valid": True,
+        "team_name": team_name,
+        "give_player": {
+            "player": give_p["player"] if give_p else give_player,
+            "full_name": give_p.get("full_name", give_player) if give_p else give_player,
+            "cost_cr": give_cost,
+            "impact_score": give_impact
+        },
+        "get_player": {
+            "player": get_player,
+            "full_name": get_full_name,
+            "estimated_valuation_cr": fair_val,
+            "impact_score": round(impact, 1),
+            "forte": target_stats["forte"],
+            "career_runs": runs,
+            "career_wickets": wkts,
+            "strike_rate": sr,
+            "economy": econ
+        },
+        "cash_adjustment_cr": cash_adjustment_cr,
+        "current_purse_cr": current_purse,
+        "new_remaining_purse_cr": max(0.0, new_purse),
+        "impact_score_delta": impact_delta,
+        "verdict": "Trade Strengthens Core (+Impact)" if impact_delta > 0 else "Trade Optimizes Purse Balance"
+    }
+
+def evaluate_custom_auction_bid(team_name: str, player_name: str, bid_cr: float, role: str = "All-Rounder", is_overseas: bool = False) -> Dict[str, Any]:
+    prof = get_franchise_auction_profile(team_name)
+    current_purse = prof["team_info"]["remaining_purse_cr"]
+    overseas_count = prof["team_info"]["overseas_count"]
+    squad_size = prof["team_info"]["squad_size"]
+    
+    stats = compute_player_empirical_forte(player_name)
+    full_name = get_player_full_name(player_name)
+    
+    runs = stats["runs"]
+    sr = stats["strike_rate"]
+    sixes = stats["sixes"]
+    fours = stats["fours"]
+    wkts = stats["wickets"]
+    econ = stats["economy"]
+    pom = stats["pom_awards"]
+    death_wkts = stats["death_wkts"]
+    
+    impact = (runs * 1.0) + (sixes * 2.5) + (wkts * 28.0) + (pom * 40.0) + (death_wkts * 12.0)
+    scarcity = 1.0
+    if role == "Fast Bowler" and econ <= 8.5 and death_wkts >= 8:
+        scarcity = 1.25
+    elif role == "All-Rounder" and runs >= 400 and wkts >= 15:
+        scarcity = 1.30
+        
+    fair_val_cr = round(max(0.75, min(27.0, 1.0 + (impact / 450.0) * scarcity)), 2)
+    vfm = round((fair_val_cr / max(0.2, bid_cr)) * 100.0, 1)
+    
+    if vfm >= 125.0:
+        roi_status = "Steal Buy / High Value"
+        roi_color = "emerald"
+    elif vfm >= 85.0:
+        roi_status = "Fair Return"
+        roi_color = "blue"
+    else:
+        roi_status = "High Cost / Premium Risk"
+        roi_color = "amber"
+        
+    is_affordable = current_purse >= bid_cr
+    new_purse = round(current_purse - bid_cr, 2) if is_affordable else current_purse
+    overseas_ok = not (is_overseas and overseas_count >= 8)
+    
+    return {
+        "player": player_name,
+        "full_name": full_name,
+        "role": role,
+        "is_overseas": is_overseas,
+        "bid_cr": bid_cr,
+        "fair_valuation_cr": fair_val_cr,
+        "vfm_index": vfm,
+        "roi_status": roi_status,
+        "roi_color": roi_color,
+        "impact_score": round(impact, 1),
+        "forte": stats["forte"],
+        "is_affordable": is_affordable,
+        "new_remaining_purse_cr": new_purse if is_affordable else current_purse,
+        "overseas_allowed": overseas_ok,
+        "squad_slots_remaining": max(0, 25 - (squad_size + 1)),
+        "verdict": f"Recommended acquisition at ₹{bid_cr} Cr with {vfm}% VFM efficiency." if (is_affordable and vfm >= 85.0) else (
+            f"Caution: Bid of ₹{bid_cr} Cr exceeds purse limit (₹{current_purse} Cr)" if not is_affordable else f"High price risk: market premium exceeds fair value by {round(bid_cr - fair_val_cr, 2)} Cr."
+        )
+    }

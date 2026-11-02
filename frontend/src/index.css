@@ -2,81 +2,171 @@
 
 @layer base {
   :root {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    --bg-page: #f8fafc;
-    --text-primary: #0f172a;
-    --card-bg: #ffffff;
-    --card-border: rgba(226, 232, 240, 0.8);
-    --accent-brave: #FB542B;
-    --accent-indigo: #434FCF;
+    --font-heading: 'Poppins', system-ui, sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Light Theme Tokens */
+    --bg-page: #F8FAFD;
+    --bg-surface: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --bg-card-elevated: #F1F5F9;
+    --border-subtle: #E2E8F0;
+    --border-card: rgba(0, 0, 0, 0.08);
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #94A3B8;
+    --brave-orange: #FB542B;
+    --brave-orange-hover: #F45202;
+    --brave-blurple: #434FCF;
+    --brave-blurple-light: #5B67E8;
+    --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
   }
 
   .dark {
-    --bg-page: #0d111a;
-    --text-primary: #f1f5f9;
-    --card-bg: #151926;
-    --card-border: rgba(255, 255, 255, 0.08);
+    /* Dark Theme Tokens (Brave Deep Void) */
+    --bg-page: #080B11;
+    --bg-surface: #0E131F;
+    --bg-card: #131828;
+    --bg-card-elevated: #1A2138;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-card: rgba(255, 255, 255, 0.08);
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --text-muted: #64748B;
+    --card-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.6), 0 0 15px -3px rgba(67, 79, 207, 0.12);
   }
 
   .theme-brave {
-    --bg-page: #080A10;
-    --text-primary: #ffffff;
-    --card-bg: #0F1322;
-    --card-border: rgba(251, 84, 43, 0.2);
+    /* Brave Amber / Solar Theme Tokens */
+    --bg-page: #0A0D15;
+    --bg-surface: #101524;
+    --bg-card: #151C30;
+    --bg-card-elevated: #1C2540;
+    --border-subtle: rgba(251, 84, 43, 0.2);
+    --border-card: rgba(251, 84, 43, 0.2);
+    --text-primary: #FFFFFF;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+    --card-shadow: 0 10px 35px -5px rgba(0, 0, 0, 0.7), 0 0 20px -2px rgba(251, 84, 43, 0.2);
   }
 
   body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: var(--font-body);
     background-color: var(--bg-page);
     color: var(--text-primary);
     @apply antialiased selection:bg-[#FB542B] selection:text-white transition-colors duration-200;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 
-  table, td, th, .stat-value {
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  table, td, th, .stat-value, .font-mono-numbers {
     font-variant-numeric: tabular-nums;
   }
 }
 
-/* Clean Card standard */
-.clean-card {
-  background-color: var(--card-bg);
-  border: 1px solid var(--card-border);
-  @apply rounded-2xl shadow-xs transition-all duration-200;
+/* Brave Leo Card Component */
+.brave-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 1.25rem;
+  box-shadow: var(--card-shadow);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.theme-brave .clean-card {
-  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5), 0 0 15px -3px rgba(67, 79, 207, 0.15);
-}
-
-.theme-brave .clean-card:hover {
+.brave-card:hover {
   border-color: rgba(251, 84, 43, 0.4);
-  box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.7), 0 0 20px -2px rgba(251, 84, 43, 0.2);
 }
 
-/* Brave Pill Button */
-.brave-btn-primary {
-  @apply inline-flex items-center justify-center font-medium rounded-full transition-all duration-200 shadow-md;
-  background: linear-gradient(135deg, #FB542B 0%, #E0350B 100%);
-  color: white;
+/* Brave Elevated Card */
+.brave-card-elevated {
+  background-color: var(--bg-card-elevated);
+  border: 1px solid var(--border-card);
+  border-radius: 1.25rem;
+  box-shadow: var(--card-shadow);
 }
+
+/* Brave Hero Container */
+.brave-hero {
+  background: radial-gradient(circle at 50% 0%, rgba(251, 84, 43, 0.15) 0%, rgba(67, 79, 207, 0.08) 50%, transparent 100%), var(--bg-page);
+}
+
+/* Brave Pill Buttons */
+.brave-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #FB542B 0%, #E0350B 100%);
+  color: #FFFFFF;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px 0 rgba(251, 84, 43, 0.39);
+}
+
 .brave-btn-primary:hover {
   background: linear-gradient(135deg, #FF663E 0%, #FB542B 100%);
-  box-shadow: 0 0 20px rgba(251, 84, 43, 0.4);
+  box-shadow: 0 6px 20px rgba(251, 84, 43, 0.5);
+  transform: translateY(-1px);
 }
 
 .brave-btn-secondary {
-  @apply inline-flex items-center justify-center font-medium rounded-full transition-all duration-200 border;
-  border-color: rgba(255, 255, 255, 0.12);
-  background: rgba(255, 255, 255, 0.05);
-  color: inherit;
-}
-.brave-btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  border-radius: 9999px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
 }
 
-/* Custom scrollbar */
+.brave-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(251, 84, 43, 0.4);
+}
+
+/* Brave Badges & Chips */
+.brave-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.brave-badge-orange {
+  background: rgba(251, 84, 43, 0.15);
+  color: #FB542B;
+  border: 1px solid rgba(251, 84, 43, 0.3);
+}
+
+.brave-badge-blurple {
+  background: rgba(67, 79, 207, 0.15);
+  color: #5B67E8;
+  border: 1px solid rgba(67, 79, 207, 0.3);
+}
+
+.brave-badge-emerald {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10B981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.brave-badge-amber {
+  background: rgba(245, 158, 11, 0.15);
+  color: #F59E0B;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+/* Clean Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -85,9 +175,9 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.3);
-  border-radius: 4px;
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(148, 163, 184, 0.5);
+  background: rgba(251, 84, 43, 0.5);
 }

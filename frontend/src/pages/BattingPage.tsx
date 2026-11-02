@@ -245,8 +245,13 @@ export const BattingPage: React.FC = () => {
                   </thead>
                   <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
                     {data.data.map((row, idx) => (
-                      <tr key={idx} className="hover:bg-slate-50">
-                        <td className="py-3 px-4 font-extrabold text-slate-900">{row.display_name}</td>
+                      <tr key={idx} className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+                        <td className="py-3 px-4">
+                          <div className="font-extrabold text-slate-900 dark:text-white">{row.full_name || row.display_name}</div>
+                          {row.full_name && row.full_name !== row.display_name && (
+                            <div className="text-[11px] text-slate-400 font-mono">({row.display_name})</div>
+                          )}
+                        </td>
                         <td className="py-3 px-4">
                           <span className="text-[10px] font-semibold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full border border-indigo-100">
                             {row.season}

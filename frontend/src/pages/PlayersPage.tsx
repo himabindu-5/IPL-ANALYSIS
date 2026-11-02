@@ -202,7 +202,7 @@ export const PlayersPage: React.FC = () => {
                 <div className="flex items-start justify-between">
                   <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-[#FB542B] to-[#434FCF] p-[2px]">
                     <div className="w-full h-full bg-slate-900 rounded-[14px] flex items-center justify-center text-white font-black text-sm">
-                      {p.display_name.charAt(0)}
+                      {(p.full_name || p.display_name).charAt(0)}
                     </div>
                   </div>
                   <span className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-full">
@@ -211,9 +211,13 @@ export const PlayersPage: React.FC = () => {
                 </div>
 
                 <h3 className="mt-3 text-base font-bold text-slate-900 dark:text-white group-hover:text-[#FB542B] transition-colors line-clamp-1">
-                  {p.display_name}
+                  {p.full_name || p.display_name}
                 </h3>
-                <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500">ID: {p.player_id}</p>
+                {p.full_name && p.full_name !== p.display_name ? (
+                  <p className="text-[11px] text-slate-400 dark:text-slate-500 font-mono">({p.display_name})</p>
+                ) : (
+                  <p className="text-[11px] font-mono text-slate-400 dark:text-slate-500">ID: {p.player_id}</p>
+                )}
 
                 <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 gap-2 text-xs">
                   <div>
@@ -252,12 +256,15 @@ export const PlayersPage: React.FC = () => {
               <div className="flex items-center space-x-4">
                 <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#FB542B] to-[#434FCF] p-0.5 shadow-lg">
                   <div className="w-full h-full bg-slate-900 rounded-[14px] flex items-center justify-center text-white text-2xl font-black">
-                    {profile?.player.display_name.charAt(0) || 'P'}
+                    {(profile?.player.full_name || profile?.player.display_name || 'P').charAt(0)}
                   </div>
                 </div>
                 <div>
-                  <h2 className="text-2xl font-black tracking-tight">{profile?.player.display_name}</h2>
+                  <h2 className="text-2xl font-black tracking-tight">{profile?.player.full_name || profile?.player.display_name}</h2>
                   <div className="flex flex-wrap items-center gap-2 mt-1">
+                    {profile?.player.full_name && profile?.player.full_name !== profile?.player.display_name && (
+                      <span className="text-xs text-slate-300 font-mono">({profile?.player.display_name})</span>
+                    )}
                     <span className="text-xs text-slate-400 font-mono">ID: {profile?.player.player_id}</span>
                     {profile?.forte && (
                       <span className="inline-flex items-center space-x-1 px-2.5 py-0.5 rounded-full bg-orange-500/20 text-[#FB542B] border border-orange-500/30 text-[11px] font-bold">

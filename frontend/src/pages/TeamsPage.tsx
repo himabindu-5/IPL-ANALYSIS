@@ -44,18 +44,18 @@ export const TeamsPage: React.FC = () => {
     loadTeams();
   }, []);
 
-  if (loading || !data) return <LoadingSpinner message="Loading team statistics..." />;
+  if (loading || !data) return <LoadingSpinner message="Loading franchise statistics..." />;
 
   return (
     <div className="space-y-6">
       
       {/* Header */}
-      <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
-        <h1 className="text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-          <Shield className="w-5 h-5 text-indigo-600" />
+      <div className="brave-card p-5 sm:p-6">
+        <h1 className="text-xl sm:text-2xl font-black font-heading text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
+          <Shield className="w-5 h-5 text-[#FB542B]" />
           Franchise & Team Analytics
         </h1>
-        <p className="text-xs text-slate-500 font-medium mt-0.5">
+        <p className="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">
           Comprehensive season records, win percentages, and match results across all 19 IPL franchises
         </p>
       </div>
@@ -74,30 +74,30 @@ export const TeamsPage: React.FC = () => {
                 onClick={() => openTeamProfile(t.team)}
                 className={`p-4 rounded-2xl border transition-all cursor-pointer ${
                   isSelected
-                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-md shadow-indigo-200'
-                    : 'bg-white hover:bg-slate-50 border-slate-200 text-slate-900 shadow-xs'
+                    ? 'bg-gradient-to-r from-[#FB542B] to-[#E0350B] text-white border-transparent shadow-lg shadow-orange-500/25 scale-101 ring-2 ring-[#FB542B]/40'
+                    : 'brave-card hover:border-[#FB542B]/40 text-slate-900 dark:text-white'
                 }`}
               >
                 <div className="flex items-center justify-between">
                   <div className="flex items-center space-x-2.5 overflow-hidden">
                     <TeamLogo teamName={t.team} size="md" />
-                    <h3 className="font-extrabold text-sm line-clamp-1">{t.team}</h3>
+                    <h3 className="font-extrabold font-heading text-sm line-clamp-1">{t.team}</h3>
                   </div>
                   <ChevronRight className={`w-4 h-4 shrink-0 ${isSelected ? 'text-white' : 'text-slate-400'}`} />
                 </div>
 
                 <div className="mt-3 grid grid-cols-3 gap-2 text-xs">
                   <div>
-                    <span className={`text-[10px] uppercase font-semibold block ${isSelected ? 'text-indigo-200' : 'text-slate-400'}`}>Matches</span>
-                    <span className="font-black text-sm">{t.matches}</span>
+                    <span className={`text-[10px] uppercase font-semibold block ${isSelected ? 'text-white/80' : 'text-slate-400'}`}>Matches</span>
+                    <span className="font-black font-heading text-sm">{t.matches}</span>
                   </div>
                   <div>
-                    <span className={`text-[10px] uppercase font-semibold block ${isSelected ? 'text-indigo-200' : 'text-slate-400'}`}>Wins</span>
-                    <span className="font-black text-sm">{t.wins}</span>
+                    <span className={`text-[10px] uppercase font-semibold block ${isSelected ? 'text-white/80' : 'text-slate-400'}`}>Wins</span>
+                    <span className="font-black font-heading text-sm">{t.wins}</span>
                   </div>
                   <div>
-                    <span className={`text-[10px] uppercase font-semibold block ${isSelected ? 'text-indigo-200' : 'text-slate-400'}`}>Win %</span>
-                    <span className="font-black text-sm">{winRate}%</span>
+                    <span className={`text-[10px] uppercase font-semibold block ${isSelected ? 'text-white/80' : 'text-slate-400'}`}>Win %</span>
+                    <span className="font-black font-heading text-sm">{winRate}%</span>
                   </div>
                 </div>
               </div>
@@ -106,48 +106,63 @@ export const TeamsPage: React.FC = () => {
         </div>
 
         {/* Right Column: Active Team Profile */}
-        <div className="lg:col-span-2 space-y-6">
+        <div className="lg:col-span-2">
           {profileLoading || !teamProfile ? (
-            <LoadingSpinner message="Fetching franchise profile..." />
+            <div className="brave-card p-12 text-center">
+              <LoadingSpinner message="Loading franchise history..." />
+            </div>
           ) : (
             <div className="space-y-6">
               
-              {/* Franchise Banner with Team Logo */}
-              <div className="bg-gradient-to-tr from-slate-900 via-indigo-950 to-slate-900 text-white p-6 rounded-3xl shadow-lg border border-slate-800">
+              {/* Franchise Profile Header */}
+              <div className="brave-card p-6">
                 <div className="flex items-center space-x-4">
-                  <TeamLogo teamName={teamProfile.team_name} size="xl" />
+                  <div className="w-16 h-16 rounded-3xl bg-slate-100 dark:bg-slate-800 p-2 flex items-center justify-center border border-slate-200 dark:border-white/[0.08]">
+                    <TeamLogo teamName={teamProfile.team_name} size="lg" />
+                  </div>
                   <div>
-                    <span className="text-xs font-bold uppercase tracking-wider text-indigo-400">IPL Franchise Profile</span>
-                    <h2 className="text-2xl font-black tracking-tight mt-0.5">{teamProfile.team_name}</h2>
+                    <h2 className="text-2xl font-black font-heading text-slate-900 dark:text-white">
+                      {teamProfile.team_name}
+                    </h2>
+                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                      {teamProfile.overall.matches} matches played • {teamProfile.overall.wins} wins • {teamProfile.seasons.length} seasons active
+                    </p>
                   </div>
                 </div>
 
-                <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-800/80 text-xs">
-                  <div>
-                    <span className="text-[10px] font-semibold text-slate-400 uppercase">Total Matches</span>
-                    <div className="text-xl font-black mt-0.5">{teamProfile.overall?.matches || 0}</div>
+                {/* Team Lifetime KPIs */}
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
+                  <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-white/[0.08]">
+                    <span className="text-[10px] text-slate-400 uppercase font-semibold block">Total Matches</span>
+                    <span className="text-lg font-black font-heading text-slate-900 dark:text-white">{teamProfile.overall.matches}</span>
                   </div>
-                  <div>
-                    <span className="text-[10px] font-semibold text-slate-400 uppercase">Total Wins</span>
-                    <div className="text-xl font-black text-emerald-400 mt-0.5">{teamProfile.overall?.wins || 0}</div>
+                  <div className="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/20">
+                    <span className="text-[10px] text-emerald-600 dark:text-emerald-400 uppercase font-semibold block">Total Wins</span>
+                    <span className="text-lg font-black font-heading text-emerald-600 dark:text-emerald-400">{teamProfile.overall.wins}</span>
                   </div>
-                  <div>
-                    <span className="text-[10px] font-semibold text-slate-400 uppercase">Total Losses</span>
-                    <div className="text-xl font-black text-rose-400 mt-0.5">{teamProfile.overall?.losses || 0}</div>
+                  <div className="p-3.5 rounded-2xl bg-rose-500/10 border border-rose-500/20">
+                    <span className="text-[10px] text-rose-600 dark:text-rose-400 uppercase font-semibold block">Total Losses</span>
+                    <span className="text-lg font-black font-heading text-rose-600 dark:text-rose-400">{teamProfile.overall.losses}</span>
                   </div>
-                  <div>
-                    <span className="text-[10px] font-semibold text-slate-400 uppercase">Ties / No Result</span>
-                    <div className="text-xl font-black text-amber-400 mt-0.5">{teamProfile.overall?.no_result_or_tie || 0}</div>
+                  <div className="p-3.5 rounded-2xl bg-indigo-500/10 border border-indigo-500/20">
+                    <span className="text-[10px] text-indigo-500 dark:text-indigo-400 uppercase font-semibold block">Lifetime Win %</span>
+                    <span className="text-lg font-black font-heading text-indigo-500 dark:text-indigo-400">
+                      {((teamProfile.overall.wins / teamProfile.overall.matches) * 100).toFixed(1)}%
+                    </span>
                   </div>
                 </div>
               </div>
 
-              {/* Season-by-Season Performance Table */}
-              <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
-                <h3 className="text-sm font-bold text-slate-900 mb-3">Season-by-Season Track Record</h3>
+              {/* Season by Season Breakdown */}
+              <div className="brave-card overflow-hidden">
+                <div className="p-4 border-b border-slate-200 dark:border-white/[0.08]">
+                  <h3 className="text-sm font-bold font-heading text-slate-900 dark:text-white uppercase tracking-wider">
+                    Season-by-Season Performance
+                  </h3>
+                </div>
                 <div className="overflow-x-auto">
                   <table className="w-full text-left text-xs">
-                    <thead className="bg-slate-50 text-slate-500 font-bold border-b border-slate-200">
+                    <thead className="bg-slate-50 dark:bg-slate-800/60 text-slate-400 font-bold border-b border-slate-200 dark:border-white/[0.08]">
                       <tr>
                         <th className="p-3">Season</th>
                         <th className="p-3 text-right">Matches</th>
@@ -157,17 +172,17 @@ export const TeamsPage: React.FC = () => {
                         <th className="p-3 text-right">Win %</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-100 font-medium">
+                    <tbody className="divide-y divide-slate-100 dark:divide-white/[0.06] font-medium text-slate-700 dark:text-slate-300">
                       {teamProfile.seasons.map((s, idx) => {
                         const wr = s.matches > 0 ? ((s.wins / s.matches) * 100).toFixed(1) : '0';
                         return (
-                          <tr key={idx} className="hover:bg-slate-50">
-                            <td className="p-3 font-bold text-slate-900">{s.season}</td>
-                            <td className="p-3 text-right text-slate-700">{s.matches}</td>
-                            <td className="p-3 text-right font-bold text-emerald-600">{s.wins}</td>
-                            <td className="p-3 text-right text-rose-600">{s.losses}</td>
-                            <td className="p-3 text-right text-slate-500">{s.no_result_or_tie}</td>
-                            <td className="p-3 text-right font-extrabold text-slate-900">{wr}%</td>
+                          <tr key={idx} className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+                            <td className="p-3 font-bold text-slate-900 dark:text-white">{s.season}</td>
+                            <td className="p-3 text-right text-slate-700 dark:text-slate-300">{s.matches}</td>
+                            <td className="p-3 text-right font-bold text-emerald-500">{s.wins}</td>
+                            <td className="p-3 text-right text-rose-500">{s.losses}</td>
+                            <td className="p-3 text-right text-slate-400">{s.no_result_or_tie}</td>
+                            <td className="p-3 text-right font-extrabold font-heading text-slate-900 dark:text-white">{wr}%</td>
                           </tr>
                         );
                       })}
@@ -178,20 +193,20 @@ export const TeamsPage: React.FC = () => {
 
               {/* Franchise Top Batters */}
               {teamProfile.top_batters.length > 0 && (
-                <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
-                  <h3 className="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
+                <div className="brave-card p-5">
+                  <h3 className="text-sm font-bold font-heading text-slate-900 dark:text-white mb-3 flex items-center gap-2">
                     <TeamLogo teamName={teamProfile.team_name} size="sm" />
                     <span>All-Time Top Batters for {teamProfile.team_name}</span>
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                     {teamProfile.top_batters.map((b, idx) => (
-                      <div key={idx} className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between">
+                      <div key={idx} className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-white/[0.08] flex items-center justify-between">
                         <div>
-                          <div className="font-bold text-slate-900">{b.batter}</div>
-                          <div className="text-[11px] text-slate-500">{b.matches} matches played</div>
+                          <div className="font-bold text-slate-900 dark:text-white">{b.batter}</div>
+                          <div className="text-[11px] text-slate-400">{b.matches} matches played</div>
                         </div>
                         <div className="text-right">
-                          <div className="font-extrabold text-indigo-600 text-sm">{b.total_runs.toLocaleString()} runs</div>
+                          <div className="font-extrabold font-heading text-[#FB542B] text-sm">{b.total_runs.toLocaleString()} runs</div>
                         </div>
                       </div>
                     ))}

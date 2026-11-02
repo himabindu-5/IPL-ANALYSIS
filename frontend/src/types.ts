@@ -97,6 +97,7 @@ export interface MatchDetailResponse {
 export interface Player {
   player_id: string;
   display_name: string;
+  full_name?: string;
   alias_count: number;
   matches_seen: number;
   registry_names: string;
@@ -115,6 +116,7 @@ export interface PlayersListResponse {
 export interface BattingSeasonStat {
   player_id: string;
   display_name: string;
+  full_name?: string;
   season: string;
   matches: number;
   innings: number;
@@ -133,6 +135,7 @@ export interface BattingSeasonStat {
 export interface BowlingSeasonStat {
   player_id: string;
   display_name: string;
+  full_name?: string;
   season: string;
   matches: number;
   innings: number;
@@ -289,6 +292,7 @@ export interface FranchiseMeta {
 
 export interface SquadPlayer {
   player: string;
+  full_name?: string;
   role: string;
   is_overseas: boolean;
   price_cr: number;
@@ -313,6 +317,7 @@ export interface SquadPlayer {
 
 export interface TradeRecommendation {
   target: string;
+  target_full_name?: string;
   team: string;
   role: string;
   price_cr: number;
@@ -350,4 +355,65 @@ export interface AuctionTeamProfileResponse {
     vfm_equation: string;
     thresholds: Array<{ status: string; range: string; color: string }>;
   };
+}
+
+export interface TradeSimulationRequest {
+  team: string;
+  give_player: string;
+  get_player: string;
+  cash_cr?: number;
+}
+
+export interface TradeSimulationResponse {
+  valid: boolean;
+  team_name: string;
+  give_player: {
+    player: string;
+    full_name: string;
+    cost_cr: number;
+    impact_score: number;
+  };
+  get_player: {
+    player: string;
+    full_name: string;
+    estimated_valuation_cr: number;
+    impact_score: number;
+    forte: string;
+    career_runs: number;
+    career_wickets: number;
+    strike_rate: number;
+    economy: number;
+  };
+  cash_adjustment_cr: number;
+  current_purse_cr: number;
+  new_remaining_purse_cr: number;
+  impact_score_delta: number;
+  verdict: string;
+}
+
+export interface BidEvaluationRequest {
+  team: string;
+  player: string;
+  bid_cr: number;
+  role?: string;
+  is_overseas?: boolean;
+}
+
+export interface BidEvaluationResponse {
+  player: string;
+  full_name: string;
+  role: string;
+  is_overseas: boolean;
+  bid_cr: number;
+  fair_valuation_cr: number;
+  vfm_index: number;
+  roi_status: string;
+  roi_color: string;
+  impact_score: number;
+  forte: string;
+  is_affordable: boolean;
+  new_remaining_purse_cr: number;
+  overseas_allowed: boolean;
+  squad_slots_remaining: number;
+  verdict: string;
 }

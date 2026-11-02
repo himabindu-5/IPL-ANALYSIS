@@ -5,7 +5,14 @@ from typing import Optional, List
 from fastapi import FastAPI, Query, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from backend.db import execute_query, db_manager
-from backend.auction import get_franchise_auction_profile, list_all_franchises, compute_player_empirical_forte
+from backend.auction import (
+    get_franchise_auction_profile,
+    list_all_franchises,
+    compute_player_empirical_forte,
+    simulate_franchise_trade,
+    evaluate_custom_auction_bid
+)
+from pydantic import BaseModel
 
 app = FastAPI(
     title="IPL Analysis API",
@@ -93,25 +100,25 @@ def build_player_search_clauses(search: str, col_prefix: str = "p."):
     clauses = []
     params = []
 
-    # Direct contains match on display_name or player_id
-    clauses.append(f"({col_prefix}display_name LIKE %s OR {col_prefix}player_id LIKE %s)")
-    params.extend([f"%{s_clean}%", f"%{s_clean}%"])
+    # Direct contains match on display_name, full_name, or player_id
+    clauses.append(f"({col_prefix}display_name LIKE %s OR {col_prefix}full_name LIKE %s OR {col_prefix}player_id LIKE %s)")
+    params.extend([f"%{s_clean}%", f"%{s_clean}%", f"%{s_clean}%"])
 
     # Check known aliases/nicknames
     low = s_clean.lower()
     if low in COMMON_FIRST_NAME_MAP:
-        clauses.append(f"{col_prefix}display_name LIKE %s")
-        params.append(COMMON_FIRST_NAME_MAP[low])
+        clauses.append(f"({col_prefix}display_name LIKE %s OR {col_prefix}full_name LIKE %s)")
+        params.extend([COMMON_FIRST_NAME_MAP[low], COMMON_FIRST_NAME_MAP[low]])
 
     # Multi-word name handling: e.g. "Virat Kohli" -> initial 'V' + last name 'Kohli'
     if len(words) >= 2:
         initial = words[0][0]
         last_word = words[-1]
         pattern = f"{initial}%{last_word}%"
-        clauses.append(f"{col_prefix}display_name LIKE %s")
-        params.append(pattern)
-        clauses.append(f"{col_prefix}display_name LIKE %s")
-        params.append(f"%{last_word}%")
+        clauses.append(f"({col_prefix}display_name LIKE %s OR {col_prefix}full_name LIKE %s)")
+        params.extend([pattern, pattern])
+        clauses.append(f"({col_prefix}display_name LIKE %s OR {col_prefix}full_name LIKE %s)")
+        params.extend([f"%{last_word}%", f"%{last_word}%"])
 
     sql_str = " (" + " OR ".join(clauses) + ") "
     return sql_str, params
@@ -461,6 +468,7 @@ def list_players(
         SELECT 
             p.player_id,
             p.display_name,
+            COALESCE(p.full_name, p.display_name) as full_name,
             p.alias_count,
             p.matches_seen,
             p.registry_names,
@@ -665,7 +673,7 @@ def get_batting_analytics(
         params.append(season)
 
     if search:
-        s_clause, s_params = build_player_search_clauses(search, "b.")
+        s_clause, s_params = build_player_search_clauses(search, "p.")
         where_parts.append(s_clause)
         params.extend(s_params)
 
@@ -675,7 +683,7 @@ def get_batting_analytics(
     sort_col = sort_by if sort_by in valid_sorts else "runs"
     sort_ord = "ASC" if order.lower() == "asc" else "DESC"
 
-    cnt = execute_query(f"SELECT COUNT(*) as total FROM batting_stats b {where_str}", tuple(params), fetchall=False)
+    cnt = execute_query(f"SELECT COUNT(*) as total FROM batting_stats b LEFT JOIN players p ON b.player_id = p.player_id {where_str}", tuple(params), fetchall=False)
     total = cnt["total"] if cnt else 0
 
     order_clause = f"ORDER BY b.{sort_col} {sort_ord}"
@@ -686,6 +694,7 @@ def get_batting_analytics(
         SELECT 
             b.player_id,
             b.display_name,
+            COALESCE(p.full_name, b.display_name) as full_name,
             b.season,
             b.matches,
             b.innings,
@@ -700,6 +709,7 @@ def get_batting_analytics(
             b.batting_average,
             b.strike_rate
         FROM batting_stats b
+        LEFT JOIN players p ON b.player_id = p.player_id
         {where_str}
         {order_clause}
         LIMIT {limit} OFFSET {offset}
@@ -707,10 +717,11 @@ def get_batting_analytics(
     rows = execute_query(query, tuple(params))
 
     top_chart_query = f"""
-        SELECT b.display_name, SUM(b.runs) as total_runs, SUM(b.sixes) as total_sixes, SUM(b.fours) as total_fours
+        SELECT COALESCE(p.full_name, b.display_name) as display_name, SUM(b.runs) as total_runs, SUM(b.sixes) as total_sixes, SUM(b.fours) as total_fours
         FROM batting_stats b
+        LEFT JOIN players p ON b.player_id = p.player_id
         {where_str}
-        GROUP BY b.player_id, b.display_name
+        GROUP BY b.player_id, COALESCE(p.full_name, b.display_name)
         ORDER BY total_runs DESC
         LIMIT 10
     """
@@ -746,7 +757,7 @@ def get_bowling_analytics(
         params.append(season)
 
     if search:
-        s_clause, s_params = build_player_search_clauses(search, "b.")
+        s_clause, s_params = build_player_search_clauses(search, "p.")
         where_parts.append(s_clause)
         params.extend(s_params)
 
@@ -760,13 +771,14 @@ def get_bowling_analytics(
     if sort_ord == "ASC":
         order_clause = f"ORDER BY CASE WHEN b.{sort_col} IS NULL THEN 999999 ELSE b.{sort_col} END ASC"
 
-    cnt = execute_query(f"SELECT COUNT(*) as total FROM bowling_stats b {where_str}", tuple(params), fetchall=False)
+    cnt = execute_query(f"SELECT COUNT(*) as total FROM bowling_stats b LEFT JOIN players p ON b.player_id = p.player_id {where_str}", tuple(params), fetchall=False)
     total = cnt["total"] if cnt else 0
 
     query = f"""
         SELECT 
             b.player_id,
             b.display_name,
+            COALESCE(p.full_name, b.display_name) as full_name,
             b.season,
             b.matches,
             b.innings,
@@ -778,6 +790,7 @@ def get_bowling_analytics(
             b.bowling_average,
             b.bowling_strike_rate
         FROM bowling_stats b
+        LEFT JOIN players p ON b.player_id = p.player_id
         {where_str}
         {order_clause}
         LIMIT {limit} OFFSET {offset}
@@ -785,10 +798,11 @@ def get_bowling_analytics(
     rows = execute_query(query, tuple(params))
 
     top_chart_query = f"""
-        SELECT b.display_name, SUM(b.wickets) as total_wickets, SUM(b.runs_conceded) as total_runs
+        SELECT COALESCE(p.full_name, b.display_name) as display_name, SUM(b.wickets) as total_wickets, SUM(b.runs_conceded) as total_runs
         FROM bowling_stats b
+        LEFT JOIN players p ON b.player_id = p.player_id
         {where_str}
-        GROUP BY b.player_id, b.display_name
+        GROUP BY b.player_id, COALESCE(p.full_name, b.display_name)
         ORDER BY total_wickets DESC
         LIMIT 10
     """
@@ -1002,6 +1016,27 @@ def get_auction_franchises():
 @app.get("/api/auction/teams/{team_name}")
 def get_auction_team(team_name: str):
     return get_franchise_auction_profile(team_name)
+
+class TradeSimulationRequest(BaseModel):
+    team: str
+    give_player: str
+    get_player: str
+    cash_cr: Optional[float] = 0.0
+
+class BidEvaluationRequest(BaseModel):
+    team: str
+    player: str
+    bid_cr: float
+    role: Optional[str] = "All-Rounder"
+    is_overseas: Optional[bool] = False
+
+@app.post("/api/auction/simulate-trade")
+def api_simulate_trade(req: TradeSimulationRequest):
+    return simulate_franchise_trade(req.team, req.give_player, req.get_player, req.cash_cr or 0.0)
+
+@app.post("/api/auction/evaluate-bid")
+def api_evaluate_bid(req: BidEvaluationRequest):
+    return evaluate_custom_auction_bid(req.team, req.player, req.bid_cr, req.role or "All-Rounder", req.is_overseas or False)
 
 # -------------------------------------------------------------
 # 11. FRONTEND STATIC FILES & SPA FALLBACK
