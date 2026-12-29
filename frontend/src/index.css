@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Enable class-based dark mode for Tailwind CSS v4 (required for 3-mode theme switcher!) */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   :root {
     --font-heading: 'Poppins', system-ui, sans-serif;
@@ -12,15 +15,15 @@
     --bg-card: #FFFFFF;
     --bg-card-elevated: #F1F5F9;
     --border-subtle: #E2E8F0;
-    --border-card: rgba(0, 0, 0, 0.08);
+    --border-card: rgba(15, 23, 42, 0.08);
     --text-primary: #0F172A;
     --text-secondary: #475569;
-    --text-muted: #94A3B8;
+    --text-muted: #64748B;
     --brave-orange: #FB542B;
-    --brave-orange-hover: #F45202;
+    --brave-orange-hover: #E0350B;
     --brave-blurple: #434FCF;
     --brave-blurple-light: #5B67E8;
-    --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+    --card-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06);
   }
 
   .dark {
@@ -29,7 +32,7 @@
     --bg-surface: #0E131F;
     --bg-card: #131828;
     --bg-card-elevated: #1A2138;
-    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-subtle: rgba(255, 255, 255, 0.09);
     --border-card: rgba(255, 255, 255, 0.08);
     --text-primary: #F8FAFC;
     --text-secondary: #94A3B8;
@@ -38,17 +41,17 @@
   }
 
   .theme-brave {
-    /* Brave Amber / Solar Theme Tokens */
+    /* Brave Solar / Cyber Theme Tokens */
     --bg-page: #0A0D15;
     --bg-surface: #101524;
     --bg-card: #151C30;
     --bg-card-elevated: #1C2540;
-    --border-subtle: rgba(251, 84, 43, 0.2);
+    --border-subtle: rgba(251, 84, 43, 0.22);
     --border-card: rgba(251, 84, 43, 0.2);
     --text-primary: #FFFFFF;
     --text-secondary: #CBD5E1;
     --text-muted: #94A3B8;
-    --card-shadow: 0 10px 35px -5px rgba(0, 0, 0, 0.7), 0 0 20px -2px rgba(251, 84, 43, 0.2);
+    --card-shadow: 0 10px 35px -5px rgba(0, 0, 0, 0.7), 0 0 20px -2px rgba(251, 84, 43, 0.18);
   }
 
   body {
@@ -67,32 +70,34 @@
   table, td, th, .stat-value, .font-mono-numbers {
     font-variant-numeric: tabular-nums;
   }
+
+  /* Clear keyboard focus rings across interactive elements */
+  :focus-visible {
+    outline: 2px solid var(--brave-orange);
+    outline-offset: 2px;
+  }
 }
 
-/* Brave Leo Card Component */
-.brave-card {
+/* Shared card classes (clean-card aliased to brave-card for compatibility) */
+.brave-card,
+.clean-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-card);
   border-radius: 1.25rem;
   box-shadow: var(--card-shadow);
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.brave-card:hover {
-  border-color: rgba(251, 84, 43, 0.4);
+.brave-card:hover,
+.clean-card:hover {
+  border-color: rgba(251, 84, 43, 0.38);
 }
 
-/* Brave Elevated Card */
 .brave-card-elevated {
   background-color: var(--bg-card-elevated);
   border: 1px solid var(--border-card);
   border-radius: 1.25rem;
   box-shadow: var(--card-shadow);
-}
-
-/* Brave Hero Container */
-.brave-hero {
-  background: radial-gradient(circle at 50% 0%, rgba(251, 84, 43, 0.15) 0%, rgba(67, 79, 207, 0.08) 50%, transparent 100%), var(--bg-page);
 }
 
 /* Brave Pill Buttons */
@@ -104,14 +109,20 @@
   border-radius: 9999px;
   background: linear-gradient(135deg, #FB542B 0%, #E0350B 100%);
   color: #FFFFFF;
-  transition: all 0.2s ease;
-  box-shadow: 0 4px 14px 0 rgba(251, 84, 43, 0.39);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  box-shadow: 0 4px 14px 0 rgba(251, 84, 43, 0.35);
+  cursor: pointer;
 }
 
-.brave-btn-primary:hover {
+.brave-btn-primary:hover:not(:disabled) {
   background: linear-gradient(135deg, #FF663E 0%, #FB542B 100%);
-  box-shadow: 0 6px 20px rgba(251, 84, 43, 0.5);
+  box-shadow: 0 6px 20px rgba(251, 84, 43, 0.45);
   transform: translateY(-1px);
+}
+
+.brave-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .brave-btn-secondary {
@@ -121,52 +132,30 @@
   font-weight: 500;
   border-radius: 9999px;
   border: 1px solid var(--border-subtle);
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--bg-card-elevated);
   color: var(--text-primary);
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  cursor: pointer;
 }
 
-.brave-btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(251, 84, 43, 0.4);
+.brave-btn-secondary:hover:not(:disabled) {
+  border-color: rgba(251, 84, 43, 0.45);
 }
 
-/* Brave Badges & Chips */
-.brave-badge {
-  display: inline-flex;
-  align-items: center;
-  border-radius: 9999px;
-  padding: 0.25rem 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+.brave-btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
-.brave-badge-orange {
-  background: rgba(251, 84, 43, 0.15);
-  color: #FB542B;
-  border: 1px solid rgba(251, 84, 43, 0.3);
+/* Scrollbar utilities */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
-.brave-badge-blurple {
-  background: rgba(67, 79, 207, 0.15);
-  color: #5B67E8;
-  border: 1px solid rgba(67, 79, 207, 0.3);
-}
-
-.brave-badge-emerald {
-  background: rgba(16, 185, 129, 0.15);
-  color: #10B981;
-  border: 1px solid rgba(16, 185, 129, 0.3);
-}
-
-.brave-badge-amber {
-  background: rgba(245, 158, 11, 0.15);
-  color: #F59E0B;
-  border: 1px solid rgba(245, 158, 11, 0.3);
-}
-
-/* Clean Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -175,9 +164,37 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.25);
+  background: rgba(148, 163, 184, 0.3);
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(251, 84, 43, 0.5);
+  background: rgba(251, 84, 43, 0.55);
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Clean print styles for PDF report exports */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+  .brave-card, .clean-card {
+    box-shadow: none !important;
+    border: 1px solid #CBD5E1 !important;
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    break-inside: avoid;
+  }
 }

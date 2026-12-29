@@ -1,6 +1,12 @@
+-- IPL Analytics & Auction War Room (2008-2026)
+-- Canonical relational schema (PostgreSQL & SQLite compatible)
+
 CREATE TABLE IF NOT EXISTS players (
     player_id VARCHAR(50) PRIMARY KEY,
     display_name TEXT NOT NULL,
+    full_name TEXT,
+    identity_status TEXT DEFAULT 'display_name_only',
+    identity_source TEXT DEFAULT 'cricsheet_match_data',
     alias_count INTEGER,
     matches_seen INTEGER,
     registry_names TEXT
@@ -96,8 +102,14 @@ CREATE TABLE IF NOT EXISTS team_season_stats (
     PRIMARY KEY (season, team)
 );
 
+CREATE INDEX IF NOT EXISTS idx_players_full_name
+ON players(full_name);
+
 CREATE INDEX IF NOT EXISTS idx_deliveries_match
 ON deliveries(match_id);
+
+CREATE INDEX IF NOT EXISTS idx_deliveries_match_innings
+ON deliveries(match_id, innings_no);
 
 CREATE INDEX IF NOT EXISTS idx_deliveries_batter
 ON deliveries(batter);
@@ -114,8 +126,23 @@ ON bowling_stats(player_id);
 CREATE INDEX IF NOT EXISTS idx_matches_season
 ON matches(season);
 
+CREATE INDEX IF NOT EXISTS idx_matches_date
+ON matches(date);
+
 CREATE INDEX IF NOT EXISTS idx_matches_team1
 ON matches(team1);
 
 CREATE INDEX IF NOT EXISTS idx_matches_team2
 ON matches(team2);
+
+CREATE INDEX IF NOT EXISTS idx_matches_winner
+ON matches(winner);
+
+CREATE INDEX IF NOT EXISTS idx_matches_venue
+ON matches(venue);
+
+CREATE INDEX IF NOT EXISTS idx_aliases_name
+ON player_match_aliases(player_name);
+
+CREATE INDEX IF NOT EXISTS idx_aliases_pid
+ON player_match_aliases(player_id);

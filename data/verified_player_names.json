@@ -1,0 +1,4856 @@
+{
+  "00ea847a": {
+    "display_name": "MA Agarwal",
+    "full_name": "Mayank Agarwal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "012829ff": {
+    "display_name": "JW Hastings",
+    "full_name": "John Hastings",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0164b064": {
+    "display_name": "MG Neser",
+    "full_name": "Michael Neser",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0184dc35": {
+    "display_name": "R Dravid",
+    "full_name": "Rahul Dravid",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "025c4400": {
+    "display_name": "MJ Suthar",
+    "full_name": "Manav Suthar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0264c10e": {
+    "display_name": "D Salunkhe",
+    "full_name": "Dinesh Salunkhe",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "02dfebbe": {
+    "display_name": "Yash Raj Punja",
+    "full_name": "Yash Raj Punja",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "030f3089": {
+    "display_name": "K Yadav",
+    "full_name": "Kuldip Yadav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "034b4b7d": {
+    "display_name": "VRV Singh",
+    "full_name": "V. R. V. Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "03806cf8": {
+    "display_name": "JR Hazlewood",
+    "full_name": "Josh Hazlewood",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "03a83c50": {
+    "display_name": "V Viyaskanth",
+    "full_name": "Vijayakanth Viyaskanth",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0404d43c": {
+    "display_name": "Liton Das",
+    "full_name": "Litton Das",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0494fa6e": {
+    "display_name": "Vishnu Vinod",
+    "full_name": "Vishnu Vinod",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "04a418e8": {
+    "display_name": "R Parag",
+    "full_name": "Riyan Parag",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "05c2ca46": {
+    "display_name": "RE van der Merwe",
+    "full_name": "Roelof van der Merwe",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0604ef16": {
+    "display_name": "SB Bangar",
+    "full_name": "Sanjay Bangar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "063b3673": {
+    "display_name": "DH Yagnik",
+    "full_name": "Dishant Yagnik",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "08548b13": {
+    "display_name": "PHKD Mendis",
+    "full_name": "Kamindu Mendis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0890552f": {
+    "display_name": "A Manohar",
+    "full_name": "Abhinav Manohar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0994d0ae": {
+    "display_name": "V Shankar",
+    "full_name": "Vijay Shankar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0a3d54b9": {
+    "display_name": "VR Aaron",
+    "full_name": "Varun Aaron",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0a476045": {
+    "display_name": "S Dhawan",
+    "full_name": "Shikhar Dhawan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0a4ebc61": {
+    "display_name": "T Henderson",
+    "full_name": "Tyron Henderson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0a509d6b": {
+    "display_name": "RK Singh",
+    "full_name": "Rinku Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0a67aec0": {
+    "display_name": "Akash Deep",
+    "full_name": "Akash Deep",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "0a8fce53": {
+    "display_name": "Mustafizur Rahman",
+    "full_name": "Mustafizur Rahman",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "0aadc906": {
+    "display_name": "PR Shah",
+    "full_name": "Pinal Shah",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0af3426f": {
+    "display_name": "SS Mundhe",
+    "full_name": "Shrikant Mundhe",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0b60eb09": {
+    "display_name": "KA Maharaj",
+    "full_name": "Keshav Maharaj",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0bacade8": {
+    "display_name": "Rahmanullah Gurbaz",
+    "full_name": "Rahmanullah Gurbaz",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "0bf15e52": {
+    "display_name": "Harmeet Singh",
+    "full_name": "Harmeet Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "0c2730df": {
+    "display_name": "A Kumble",
+    "full_name": "Anil Kumble",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0c432afb": {
+    "display_name": "P Parameswaran",
+    "full_name": "Prasanth Parameswaran",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0c94f480": {
+    "display_name": "UBT Chand",
+    "full_name": "Unmukt Chand",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0c9652b0": {
+    "display_name": "HR Shokeen",
+    "full_name": "Hrithik Shokeen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0d232ffd": {
+    "display_name": "MA Khote",
+    "full_name": "Musavir Khote",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0dc00542": {
+    "display_name": "Shahid Afridi",
+    "full_name": "Shahid Afridi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "0ebfb1ad": {
+    "display_name": "E Lewis",
+    "full_name": "Evin Lewis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0ed0cdbf": {
+    "display_name": "H Das",
+    "full_name": "Halhadar Das",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0f12f9df": {
+    "display_name": "NLTC Perera",
+    "full_name": "Thisara Perera",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0f721006": {
+    "display_name": "JO Holder",
+    "full_name": "Jason Holder",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "0fa5042b": {
+    "display_name": "L Ronchi",
+    "full_name": "Luke Ronchi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "107c26fb": {
+    "display_name": "KT Maphaka",
+    "full_name": "Kwena Maphaka",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "10a91f35": {
+    "display_name": "Shoaib Akhtar",
+    "full_name": "Shoaib Akhtar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "11061889": {
+    "display_name": "SR Dubey",
+    "full_name": "Saurabh Dubey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "11614d87": {
+    "display_name": "D Pretorius",
+    "full_name": "Dwaine Pretorius",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "119678fd": {
+    "display_name": "KV Sharma",
+    "full_name": "Karn Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "11df3dc8": {
+    "display_name": "MJ Lumb",
+    "full_name": "Michael Lumb",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "12314277": {
+    "display_name": "Arshad Khan",
+    "full_name": "Arshad Khan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "12b610c2": {
+    "display_name": "TM Head",
+    "full_name": "Travis Head",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "12eddf28": {
+    "display_name": "RJ Harris",
+    "full_name": "Ryan Harris",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "133bbd61": {
+    "display_name": "Brijesh Sharma",
+    "full_name": "Brijesh Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "1399b39c": {
+    "display_name": "Anmolpreet Singh",
+    "full_name": "Anmolpreet Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "13c35c9e": {
+    "display_name": "TG Southee",
+    "full_name": "Tim Southee",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "13fc5c6d": {
+    "display_name": "DS Rathi",
+    "full_name": "Digvesh Rathi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "14b14cd8": {
+    "display_name": "DM Bravo",
+    "full_name": "Darren Bravo",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "14f96089": {
+    "display_name": "A Zampa",
+    "full_name": "Adam Zampa",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1558d83b": {
+    "display_name": "GS Sandhu",
+    "full_name": "Gurinder Sandhu",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "16043342": {
+    "display_name": "AB McDonald",
+    "full_name": "Andrew McDonald",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1647bd37": {
+    "display_name": "Karanveer Singh",
+    "full_name": "Karanveer Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "16605a1b": {
+    "display_name": "AA Kazi",
+    "full_name": "Abrar Kazi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "16dfcc19": {
+    "display_name": "Umar Gul",
+    "full_name": "Umar Gul",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "172dff15": {
+    "display_name": "C Bosch",
+    "full_name": "Corbin Bosch",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1763bc6c": {
+    "display_name": "X Thalaivan Sargunam",
+    "full_name": "Thalaivan Sargunam",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "18c78b11": {
+    "display_name": "RE Levi",
+    "full_name": "Richard Levi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "18e6906e": {
+    "display_name": "A Choudhary",
+    "full_name": "Aniket Choudhary",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "19b9f399": {
+    "display_name": "CJ Green",
+    "full_name": "Chris Green",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1a0c3177": {
+    "display_name": "P Awana",
+    "full_name": "Parvinder Awana",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1a156c88": {
+    "display_name": "DJM Short",
+    "full_name": "D'Arcy Short",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1a2676c5": {
+    "display_name": "SA Abbott",
+    "full_name": "Sean Abbott",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1abb78f8": {
+    "display_name": "SN Thakur",
+    "full_name": "Shardul Thakur",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1ac746c8": {
+    "display_name": "Atharva Taide",
+    "full_name": "Atharva Taide",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "1b7b0fa7": {
+    "display_name": "Vivrant Sharma",
+    "full_name": "Vivrant Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "1be70c88": {
+    "display_name": "LPC Silva",
+    "full_name": "Chamara Silva",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1c17e270": {
+    "display_name": "RV Uthappa",
+    "full_name": "Robin Uthappa",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1c2a64cd": {
+    "display_name": "A Ashish Reddy",
+    "full_name": "Ashish Reddy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1c84109e": {
+    "display_name": "MD Choudhary",
+    "full_name": "Mukesh Choudhary",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1c914163": {
+    "display_name": "Yuvraj Singh",
+    "full_name": "Yuvraj Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "1cb14aa4": {
+    "display_name": "CJ Dala",
+    "full_name": "Junior Dala",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1da489ff": {
+    "display_name": "S Kaushik",
+    "full_name": "Shivil Kaushik",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1dc12ab9": {
+    "display_name": "SK Raina",
+    "full_name": "Suresh Raina",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1e030637": {
+    "display_name": "V Puthur",
+    "full_name": "Vignesh Puthur",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1e66c162": {
+    "display_name": "JD Unadkat",
+    "full_name": "Jaydev Unadkat",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1ee08e9a": {
+    "display_name": "JA Richardson",
+    "full_name": "Jhye Richardson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1efb8a28": {
+    "display_name": "AC Blizzard",
+    "full_name": "Aiden Blizzard",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "1fc6ef83": {
+    "display_name": "SD Hope",
+    "full_name": "Shai Hope",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2049f3a0": {
+    "display_name": "SJ Srivastava",
+    "full_name": "Shalabh Srivastava",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "20a941bb": {
+    "display_name": "M Ntini",
+    "full_name": "Makhaya Ntini",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "21ac077a": {
+    "display_name": "RR Bose",
+    "full_name": "Ranadeb Bose",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "21d4e29b": {
+    "display_name": "Navdeep Saini",
+    "full_name": "Navdeep Saini",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "235c2bb6": {
+    "display_name": "H Klaasen",
+    "full_name": "Heinrich Klaasen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "23ac69e6": {
+    "display_name": "RJ Quiney",
+    "full_name": "Rob Quiney",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "23cca426": {
+    "display_name": "OF Smith",
+    "full_name": "Odean Smith",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "23eeb873": {
+    "display_name": "DL Chahar",
+    "full_name": "Deepak Chahar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "244048f6": {
+    "display_name": "Arshdeep Singh",
+    "full_name": "Arshdeep Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "245c97cb": {
+    "display_name": "TS Mills",
+    "full_name": "Tymal Mills",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2461eef2": {
+    "display_name": "PA Reddy",
+    "full_name": "Akshath Reddy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2498e163": {
+    "display_name": "JR Hopes",
+    "full_name": "James Hopes",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "249abedf": {
+    "display_name": "Jalaj S Saxena",
+    "full_name": "Jalaj Saxena",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "249d60c9": {
+    "display_name": "AU Rashid",
+    "full_name": "Adil Rashid",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "24d94623": {
+    "display_name": "Ankit Sharma",
+    "full_name": "Ankit Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2503e881": {
+    "display_name": "A Nel",
+    "full_name": "André Nel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "25228673": {
+    "display_name": "Harsh Dubey",
+    "full_name": "Harsh Dubey",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "25eeb281": {
+    "display_name": "PC Valthaty",
+    "full_name": "Paul Valthaty",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "25f7b7d6": {
+    "display_name": "T Banton",
+    "full_name": "Tom Banton",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "260fd380": {
+    "display_name": "AM Salvi",
+    "full_name": "Aavishkar Salvi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "266849c1": {
+    "display_name": "R Goyal",
+    "full_name": "Raghav Goyal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "26989d80": {
+    "display_name": "Shashank Singh",
+    "full_name": "Shashank Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "26a85969": {
+    "display_name": "R Dhawan",
+    "full_name": "Rishi Dhawan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "26d041c4": {
+    "display_name": "Sikandar Raza",
+    "full_name": "Sikandar Raza",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "26d76ad9": {
+    "display_name": "Virat Singh",
+    "full_name": "Virat Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "26e5cabf": {
+    "display_name": "MK Tiwary",
+    "full_name": "Manoj Tiwary",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "26ff4c29": {
+    "display_name": "RJ Peterson",
+    "full_name": "Robin Peterson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "271f83cd": {
+    "display_name": "SA Yadav",
+    "full_name": "Suryakumar Yadav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2728e7e9": {
+    "display_name": "P Dogra",
+    "full_name": "Paras Dogra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "272d796e": {
+    "display_name": "BR Dunk",
+    "full_name": "Ben Dunk",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "27af6414": {
+    "display_name": "BJ Rohrer",
+    "full_name": "Ben Rohrer",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "27e71d47": {
+    "display_name": "K Upadhyay",
+    "full_name": "Krishnakant Upadhyay",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "280fff14": {
+    "display_name": "Sakib Hussain",
+    "full_name": "Sakib Hussain",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2815fe50": {
+    "display_name": "AA Jhunjhunwala",
+    "full_name": "Abhishek Jhunjhunwala",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "287686fd": {
+    "display_name": "S Narwal",
+    "full_name": "Sumit Narwal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "28c78fb3": {
+    "display_name": "Harpreet Singh",
+    "full_name": "Harpreet Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "297b26da": {
+    "display_name": "Yashpal Singh",
+    "full_name": "Yashpal Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "29d72eb2": {
+    "display_name": "AA Chavan",
+    "full_name": "Ankeet Chavan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "29e95537": {
+    "display_name": "AM Rahane",
+    "full_name": "Ajinkya Rahane",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2a2e6343": {
+    "display_name": "DT Christian",
+    "full_name": "Daniel Christian",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2a72fd4f": {
+    "display_name": "Harmeet Singh",
+    "full_name": "Harmeet Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2af1b6d2": {
+    "display_name": "AN Ahmed",
+    "full_name": "Abu Nechim",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2b6e6dec": {
+    "display_name": "AC Gilchrist",
+    "full_name": "Adam Gilchrist",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2b801189": {
+    "display_name": "Mayank Rawat",
+    "full_name": "Mayank Rawat",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2bb09eb2": {
+    "display_name": "Mohammad Ashraful",
+    "full_name": "Mohammad Ashraful",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2be41edb": {
+    "display_name": "MJ Guptill",
+    "full_name": "Martin Guptill",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2c25d4f5": {
+    "display_name": "D Padikkal",
+    "full_name": "Devdutt Padikkal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2c76b512": {
+    "display_name": "DJ Muthuswami",
+    "full_name": "Domnic Joseph",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2cdce1be": {
+    "display_name": "C Sakariya",
+    "full_name": "Chetan Sakariya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2cffab74": {
+    "display_name": "Mukesh Kumar",
+    "full_name": "Mukesh Kumar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2d140b79": {
+    "display_name": "AA Kulkarni",
+    "full_name": "Arshin Kulkarni",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2e11c706": {
+    "display_name": "BCJ Cutting",
+    "full_name": "Ben Cutting",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2e171977": {
+    "display_name": "AR Patel",
+    "full_name": "Axar Patel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2e78f685": {
+    "display_name": "KR Sen",
+    "full_name": "Kuldeep Sen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2e81a32d": {
+    "display_name": "B Kumar",
+    "full_name": "Bhuvneshwar Kumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2e8994e7": {
+    "display_name": "JP Duminy",
+    "full_name": "JP Duminy",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2e9fdf9b": {
+    "display_name": "DAJ Bracewell",
+    "full_name": "Doug Bracewell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2ed569a0": {
+    "display_name": "RD Chahar",
+    "full_name": "Rahul Chahar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2eeb4370": {
+    "display_name": "C Madan",
+    "full_name": "Chandan Madan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "2f3817ce": {
+    "display_name": "TP Sudhindra",
+    "full_name": "TP Sudhindra",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2f49c897": {
+    "display_name": "Mohammed Siraj",
+    "full_name": "Mohammed Siraj",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "2f9d0389": {
+    "display_name": "LH Ferguson",
+    "full_name": "Lockie Ferguson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "30a2649b": {
+    "display_name": "CM Gautam",
+    "full_name": "Muralidharen Gautam",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "30a45b23": {
+    "display_name": "SPD Smith",
+    "full_name": "Steve Smith",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "30df8c66": {
+    "display_name": "Simarjeet Singh",
+    "full_name": "Simarjeet Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "30e37810": {
+    "display_name": "Sunny Singh",
+    "full_name": "Sunny Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "3204c99f": {
+    "display_name": "G Coetzee",
+    "full_name": "Gerald Coetzee",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "32198ae0": {
+    "display_name": "MC Henriques",
+    "full_name": "Moisés Henriques",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3241e3fd": {
+    "display_name": "N Pooran",
+    "full_name": "Nicolas Pooran",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "327b58d3": {
+    "display_name": "PVD Chameera",
+    "full_name": "Dushmantha Chameera",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "331ea488": {
+    "display_name": "UT Khawaja",
+    "full_name": "Usman Khawaja",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3355b542": {
+    "display_name": "F du Plessis",
+    "full_name": "Faf du Plessis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "33a364a6": {
+    "display_name": "R Bhatia",
+    "full_name": "Rajat Bhatia",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "33cb3411": {
+    "display_name": "Younis Khan",
+    "full_name": "Younus Khan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "33ffc3dd": {
+    "display_name": "R Sanjay Yadav",
+    "full_name": "Sanjay Yadav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "342d8ade": {
+    "display_name": "CRD Fernando",
+    "full_name": "Dilhara Fernando",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "350bb1b1": {
+    "display_name": "AF Milne",
+    "full_name": "Adam Milne",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "35205dfc": {
+    "display_name": "DR Smith",
+    "full_name": "Dwayne Smith",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3576e47e": {
+    "display_name": "S Badrinath",
+    "full_name": "Subramaniam Badrinath",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "35f173a0": {
+    "display_name": "MP Breetzke",
+    "full_name": "Matthew Breetzke",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "36619795": {
+    "display_name": "Zeeshan Ansari",
+    "full_name": "Zeeshan Ansari",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "36d33dd0": {
+    "display_name": "RR Sarwan",
+    "full_name": "Ramnaresh Sarwan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "372455c4": {
+    "display_name": "Q de Kock",
+    "full_name": "Quinton de Kock",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "378daa89": {
+    "display_name": "Aman Hakim Khan",
+    "full_name": "Aman Hakim Khan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "38f2c66c": {
+    "display_name": "VS Yeligati",
+    "full_name": "Vikrant Yeligati",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "39086549": {
+    "display_name": "JR Philippe",
+    "full_name": "Josh Philippe",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "39a2dfa8": {
+    "display_name": "R Tewatia",
+    "full_name": "Rahul Tewatia",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "39ed0d2f": {
+    "display_name": "KS Sharma",
+    "full_name": "Karan Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "39f01cdb": {
+    "display_name": "KP Pietersen",
+    "full_name": "Kevin Pietersen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "39f82db3": {
+    "display_name": "DJ Harris",
+    "full_name": "Daniel Harris",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3a02626a": {
+    "display_name": "AG Paunikar",
+    "full_name": "Amit Paunikar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3a60e0b5": {
+    "display_name": "WD Parnell",
+    "full_name": "Wayne Parnell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3ae3f034": {
+    "display_name": "AUK Pathan",
+    "full_name": "Asad Ullah Khan Pathan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3b53243a": {
+    "display_name": "XC Bartlett",
+    "full_name": "Xavier Bartlett",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3c28853f": {
+    "display_name": "Sediqullah Atal",
+    "full_name": "Sediqullah Atal",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "3c55c703": {
+    "display_name": "JG Bethell",
+    "full_name": "Jacob Bethell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3c6ffae8": {
+    "display_name": "YK Pathan",
+    "full_name": "Yusuf Pathan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3cea23da": {
+    "display_name": "N Sindhu",
+    "full_name": "Nishant Sindhu",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3d284ca3": {
+    "display_name": "PD Salt",
+    "full_name": "Philip Salt",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3d7e087f": {
+    "display_name": "SK Trivedi",
+    "full_name": "Siddharth Trivedi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3d8feaf8": {
+    "display_name": "MR Marsh",
+    "full_name": "Mitchell Marsh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3dba85c2": {
+    "display_name": "WA Mota",
+    "full_name": "Wilkin Mota",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3eac9d95": {
+    "display_name": "JDP Oram",
+    "full_name": "Jacob Oram",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3edb58fc": {
+    "display_name": "AD Mascarenhas",
+    "full_name": "Dimitri Mascarenhas",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3fb19989": {
+    "display_name": "MA Starc",
+    "full_name": "Mitchell Starc",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3fca55af": {
+    "display_name": "S Sohal",
+    "full_name": "Sunny Sohal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "3ff033bb": {
+    "display_name": "MD Shanaka",
+    "full_name": "Dasun Shanaka",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "402f8494": {
+    "display_name": "RJ Gleeson",
+    "full_name": "Richard Gleeson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "40caa465": {
+    "display_name": "T Kohli",
+    "full_name": "Taruwar Kohli",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4125d931": {
+    "display_name": "J Suchith",
+    "full_name": "Jagadeesha Suchith",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4180d897": {
+    "display_name": "JE Taylor",
+    "full_name": "Jerome Taylor",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "41eb4a4f": {
+    "display_name": "R Vinay Kumar",
+    "full_name": "Vinay Kumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4329fbb5": {
+    "display_name": "SR Watson",
+    "full_name": "Shane Watson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4353bba5": {
+    "display_name": "YA Abdulla",
+    "full_name": "Yusuf Abdulla",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "441c72ae": {
+    "display_name": "P Ray Barman",
+    "full_name": "Prayas Ray Barman",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "449f4e3c": {
+    "display_name": "B Muzarabani",
+    "full_name": "Blessing Muzarabani",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "44a89551": {
+    "display_name": "KS Bharat",
+    "full_name": "Srikar Bharat",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "44aac2f0": {
+    "display_name": "Arjun Tendulkar",
+    "full_name": "Arjun Tendulkar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "44afbf2d": {
+    "display_name": "NJ Maddinson",
+    "full_name": "Nic Maddinson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "45a43fe2": {
+    "display_name": "RD Gaikwad",
+    "full_name": "Ruturaj Gaikwad",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "45c2196c": {
+    "display_name": "DE Bollinger",
+    "full_name": "Doug Bollinger",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "45eda7c8": {
+    "display_name": "CA Lynn",
+    "full_name": "Chris Lynn",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "462411b3": {
+    "display_name": "JJ Bumrah",
+    "full_name": "Jasprit Bumrah",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "465aa633": {
+    "display_name": "N Burger",
+    "full_name": "Nandre Burger",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4663bd23": {
+    "display_name": "TL Seifert",
+    "full_name": "Tim Seifert",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "469ea22b": {
+    "display_name": "KMDN Kulasekara",
+    "full_name": "Nuwan Kulasekara",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "46a9bea1": {
+    "display_name": "TU Deshpande",
+    "full_name": "Tushar Deshpande",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "470f446b": {
+    "display_name": "V Suryavanshi",
+    "full_name": "Vaibhav Suryavanshi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4885bbe6": {
+    "display_name": "Yudhvir Singh",
+    "full_name": "Yudhvir Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "48a1d7b7": {
+    "display_name": "SO Hetmyer",
+    "full_name": "Shimron Hetmyer",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "48fd7349": {
+    "display_name": "MEK Hussey",
+    "full_name": "Michael Hussey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4933f499": {
+    "display_name": "JP Behrendorff",
+    "full_name": "Jason Behrendorff",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "495d42a5": {
+    "display_name": "R Ashwin",
+    "full_name": "Ravichandran Ashwin",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4a8a2e3b": {
+    "display_name": "MS Dhoni",
+    "full_name": "MS Dhoni",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "4ae1755b": {
+    "display_name": "HC Brook",
+    "full_name": "Harry Brook",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4b31f3a3": {
+    "display_name": "Yash Thakur",
+    "full_name": "Yash Thakur",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "4b4d1957": {
+    "display_name": "PM Sarvesh Kumar",
+    "full_name": "Sarvesh Kumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4b57e452": {
+    "display_name": "M Vijay",
+    "full_name": "Murali Vijay",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4ba44e19": {
+    "display_name": "M Muralitharan",
+    "full_name": "Muttiah Muralitharan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4bd09374": {
+    "display_name": "Akash Madhwal",
+    "full_name": "Akash Mandwaal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4c4fa80b": {
+    "display_name": "SMSM Senanayake",
+    "full_name": "Sachithra Senanayake",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4c5d73db": {
+    "display_name": "CR Woakes",
+    "full_name": "Chris Woakes",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4d5a1617": {
+    "display_name": "R Bishnoi",
+    "full_name": "Rajesh Bishnoi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4d6d6280": {
+    "display_name": "Salman Butt",
+    "full_name": "Salman Butt",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "4d7f517e": {
+    "display_name": "AJ Hosein",
+    "full_name": "Akeal Hosein",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4e04666c": {
+    "display_name": "YV Takawale",
+    "full_name": "Yogesh Takawale",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4ec07775": {
+    "display_name": "RN ten Doeschate",
+    "full_name": "Ryan ten Doeschate",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "4f629497": {
+    "display_name": "SE Bond",
+    "full_name": "Shane Edward Bond",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5056011d": {
+    "display_name": "GJ Bailey",
+    "full_name": "George Bailey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "50758325": {
+    "display_name": "B Geeves",
+    "full_name": "Brett Geeves",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "508a1ea7": {
+    "display_name": "SE Marsh",
+    "full_name": "Shaun Marsh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "50c09020": {
+    "display_name": "Ashok Sharma",
+    "full_name": "Ashok Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "50c6bc2b": {
+    "display_name": "LS Livingstone",
+    "full_name": "Liam Livingstone",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "51a3c5ef": {
+    "display_name": "MJ McClenaghan",
+    "full_name": "Mitchell McClenaghan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "51ec3919": {
+    "display_name": "T Vijay",
+    "full_name": "Tripurana Vijay",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "52294a79": {
+    "display_name": "H Sharma",
+    "full_name": "Himanshu Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "529eb9e0": {
+    "display_name": "OC McCoy",
+    "full_name": "Obed McCoy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "531f0278": {
+    "display_name": "K Santokie",
+    "full_name": "Krishmar Santokie",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "53f27a35": {
+    "display_name": "BB Samantray",
+    "full_name": "Biplab Samantray",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "53fe6ee4": {
+    "display_name": "DS Lehmann",
+    "full_name": "Darren Lehmann",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "541f85c9": {
+    "display_name": "SP Goswami",
+    "full_name": "Shreevats Goswami",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5451a2c1": {
+    "display_name": "B Chipli",
+    "full_name": "Bharat Chipli",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "548516a6": {
+    "display_name": "Ravi Singh",
+    "full_name": "Ravi Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "54e52590": {
+    "display_name": "Vijaykumar Vyshak",
+    "full_name": "Vyshak Vijay Kumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "557153ca": {
+    "display_name": "KK Cooper",
+    "full_name": "Kevon Cooper",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5574750c": {
+    "display_name": "JC Archer",
+    "full_name": "Jofra Archer",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5673a3fc": {
+    "display_name": "NL McCullum",
+    "full_name": "Nathan McCullum",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "56ab442f": {
+    "display_name": "NM Coulter-Nile",
+    "full_name": "Nathan Coulter-Nile",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5724e517": {
+    "display_name": "Tanush Kotian",
+    "full_name": "Tanush Kotian",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "5748e866": {
+    "display_name": "TD Paine",
+    "full_name": "Tim Paine",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5750bcb4": {
+    "display_name": "E Malinga",
+    "full_name": "Eshan Malinga",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "57ca01b3": {
+    "display_name": "Kumar Kushagra",
+    "full_name": "Kumar Kushagra",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "57ee1fde": {
+    "display_name": "YS Chahal",
+    "full_name": "Yuzvendra Chahal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "57efa3be": {
+    "display_name": "SB Styris",
+    "full_name": "Scott Styris",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "59559bc2": {
+    "display_name": "J Overton",
+    "full_name": "Jamie Overton",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5afd4539": {
+    "display_name": "MS Bisla",
+    "full_name": "Manvinder Bisla",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5b040b81": {
+    "display_name": "A Singh",
+    "full_name": "Amit Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5b16a806": {
+    "display_name": "A Dananjaya",
+    "full_name": "Akila Dananjaya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5b615e7c": {
+    "display_name": "Raghu Sharma",
+    "full_name": "Raghu Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "5b7ab5a9": {
+    "display_name": "CV Varun",
+    "full_name": "Varun Chakravarthy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5b8c830e": {
+    "display_name": "KH Pandya",
+    "full_name": "Krunal Pandya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5bb1a1c4": {
+    "display_name": "I Sharma",
+    "full_name": "Ishant Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5bb5a915": {
+    "display_name": "M Morkel",
+    "full_name": "Morné Morkel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5bdcdb72": {
+    "display_name": "TM Dilshan",
+    "full_name": "Tillakaratne Dilshan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5d096f3d": {
+    "display_name": "RR Powar",
+    "full_name": "Ramesh Powar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5d1e7582": {
+    "display_name": "BKG Mendis",
+    "full_name": "Kusal Mendis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5d2eea49": {
+    "display_name": "Kartik Tyagi",
+    "full_name": "Kartik Tyagi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "5d9a1a73": {
+    "display_name": "R Sharma",
+    "full_name": "Rahul Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5f26df4f": {
+    "display_name": "VS Malik",
+    "full_name": "Vikramjeet Malik",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5f4e9e8f": {
+    "display_name": "RR Raje",
+    "full_name": "Rohan Raje",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5f547c8b": {
+    "display_name": "Rashid Khan",
+    "full_name": "Rashid Khan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "5f5d3ad4": {
+    "display_name": "SS Shaikh",
+    "full_name": "Shoaib Shaikh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5fa06777": {
+    "display_name": "IK Pathan",
+    "full_name": "Irfan Pathan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "5ffc0565": {
+    "display_name": "V Nigam",
+    "full_name": "Vipraj Nigam",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6042bf26": {
+    "display_name": "NJ Rimmington",
+    "full_name": "Nathan Rimmington",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "60500956": {
+    "display_name": "RV Patel",
+    "full_name": "Ripal Patel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "605b7efa": {
+    "display_name": "MC Juneja",
+    "full_name": "Manpreet Juneja",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "60aa2db3": {
+    "display_name": "LG Pretorius",
+    "full_name": "Migael Pretorius",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "611926bc": {
+    "display_name": "GR Napier",
+    "full_name": "Graham Napier",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6165bca6": {
+    "display_name": "A Mukund",
+    "full_name": "Abhinav Mukund",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "619aa81f": {
+    "display_name": "W Jaffer",
+    "full_name": "Wasim Jaffer",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "62175638": {
+    "display_name": "Karim Janat",
+    "full_name": "Karim Janat",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "622cc511": {
+    "display_name": "U Kaul",
+    "full_name": "Uday Kaul",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "626c5379": {
+    "display_name": "R Sathish",
+    "full_name": "Rajagopal Sathish",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "62af8546": {
+    "display_name": "Mohammad Nabi",
+    "full_name": "Mohammad Nabi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "62e07f92": {
+    "display_name": "KH Devdhar",
+    "full_name": "Kedar Devdhar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "63bff7f9": {
+    "display_name": "SM Harwood",
+    "full_name": "Shane Harwood",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "641ac5ff": {
+    "display_name": "IS Sodhi",
+    "full_name": "Ish Sodhi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "64775749": {
+    "display_name": "RP Meredith",
+    "full_name": "Riley Meredith",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "64839cb3": {
+    "display_name": "M Pathirana",
+    "full_name": "Matheesha Pathirana",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "64a4c383": {
+    "display_name": "S Sriram",
+    "full_name": "Sridharan Sriram",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "64c34cd0": {
+    "display_name": "Shoaib Malik",
+    "full_name": "Shoaib Malik",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "64d43928": {
+    "display_name": "Sohail Tanvir",
+    "full_name": "Sohail Tanvir",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "650d5e49": {
+    "display_name": "R Powell",
+    "full_name": "Rovman Powell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6581d753": {
+    "display_name": "JM Kemp",
+    "full_name": "Justin Kemp",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "65b6943c": {
+    "display_name": "L Wood",
+    "full_name": "Luke Wood",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "662c47a6": {
+    "display_name": "Y Nagar",
+    "full_name": "Yogesh Nagar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "663b5e34": {
+    "display_name": "PN Mankad",
+    "full_name": "Prerak Mankad",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "66b30f71": {
+    "display_name": "AB Dinda",
+    "full_name": "Ashok Dinda",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "66cf56a5": {
+    "display_name": "A Mithun",
+    "full_name": "Abhimanyu Mithun",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "670709ec": {
+    "display_name": "SB Joshi",
+    "full_name": "Sunil Joshi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "67af6f81": {
+    "display_name": "RW Price",
+    "full_name": "Ray Price",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6821ac10": {
+    "display_name": "JJ van der Wath",
+    "full_name": "Johan van der Wath",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6834d1f2": {
+    "display_name": "B Stanlake",
+    "full_name": "Billy Stanlake",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "68c56d09": {
+    "display_name": "KA Jamieson",
+    "full_name": "Kyle Jamieson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "69762509": {
+    "display_name": "DR Martyn",
+    "full_name": "Damien Martyn",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "69be866a": {
+    "display_name": "Anureet Singh",
+    "full_name": "Anureet Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "69d03465": {
+    "display_name": "AT Carey",
+    "full_name": "Alex Carey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6a26221c": {
+    "display_name": "AK Markram",
+    "full_name": "Aiden Markram",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6ad3a659": {
+    "display_name": "P Amarnath",
+    "full_name": "Palani Amarnath",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6aed7e79": {
+    "display_name": "PV Tambe",
+    "full_name": "Pravin Tambe",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6afb26d6": {
+    "display_name": "MD Mishra",
+    "full_name": "Mohnish Mishra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6b19d823": {
+    "display_name": "A Mishra",
+    "full_name": "Amit Mishra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6b2ff18f": {
+    "display_name": "SB Dubey",
+    "full_name": "Shubham Dubey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6b71e6cf": {
+    "display_name": "KC Sangakkara",
+    "full_name": "Kumar Sangakkara",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6b8eb6e5": {
+    "display_name": "S Sreesanth",
+    "full_name": "S. Sreesanth",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6c19c6e5": {
+    "display_name": "YBK Jaiswal",
+    "full_name": "Yashasvi Jaiswal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6c6591ab": {
+    "display_name": "PP Ojha",
+    "full_name": "Pragyan Ojha",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6c79c098": {
+    "display_name": "DA Payne",
+    "full_name": "David Payne",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6c882e9a": {
+    "display_name": "PBB Rajapaksa",
+    "full_name": "Bhanuka Rajapaksa",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6dbcf855": {
+    "display_name": "VH Zol",
+    "full_name": "Vijay Zol",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6eb146d2": {
+    "display_name": "Gurkeerat Singh",
+    "full_name": "Gurkeerat Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "6ec424a9": {
+    "display_name": "ND Doshi",
+    "full_name": "Nayan Doshi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "6ef60d3a": {
+    "display_name": "Kamran Khan",
+    "full_name": "Kamran Khan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "6f49cc6e": {
+    "display_name": "Shivam Sharma",
+    "full_name": "Shivam Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7023d182": {
+    "display_name": "AN Ghosh",
+    "full_name": "Arindam Ghosh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7050a1e7": {
+    "display_name": "DB Das",
+    "full_name": "Debabrata Das",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "709b0bac": {
+    "display_name": "SS Tiwary",
+    "full_name": "Saurabh Tiwary",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "70d205c9": {
+    "display_name": "AT Rayudu",
+    "full_name": "Ambati Rayudu",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "710dd98c": {
+    "display_name": "MN van Wyk",
+    "full_name": "Morné van Wyk",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7210d461": {
+    "display_name": "Yash Dayal",
+    "full_name": "Yash Dayal",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "725529bc": {
+    "display_name": "SC Ganguly",
+    "full_name": "Sourav Ganguly",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "72861603": {
+    "display_name": "GC Smith",
+    "full_name": "Graeme Smith",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "73ad96ed": {
+    "display_name": "DJ Hooda",
+    "full_name": "Deepak Hooda",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "73c18486": {
+    "display_name": "KR Mayers",
+    "full_name": "Kyle Mayers",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "740742ef": {
+    "display_name": "RG Sharma",
+    "full_name": "Rohit Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "75224f22": {
+    "display_name": "KMA Paul",
+    "full_name": "Keemo Paul",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "752f7486": {
+    "display_name": "Ishan Kishan",
+    "full_name": "Ishan Kishan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "756389bd": {
+    "display_name": "S Vidyut",
+    "full_name": "Vidyut Sivaramakrishnan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "759ac88f": {
+    "display_name": "MM Sharma",
+    "full_name": "Mohit Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "75de770f": {
+    "display_name": "T Taibu",
+    "full_name": "Tatenda Taibu",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "76388dc8": {
+    "display_name": "S Badree",
+    "full_name": "Samuel Badree",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "765a4731": {
+    "display_name": "Mukesh Choudhary",
+    "full_name": "Mukesh Choudhary",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "77255a9e": {
+    "display_name": "RA Tripathi",
+    "full_name": "Rahul Tripathi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "77b1aa15": {
+    "display_name": "Harshit Rana",
+    "full_name": "Harshit Rana",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "78eb4223": {
+    "display_name": "KAJ Roach",
+    "full_name": "Kemar Roach",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "798934ea": {
+    "display_name": "C Ganapathy",
+    "full_name": "C. Ganapathy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "798cc28e": {
+    "display_name": "KM Asif",
+    "full_name": "KM Asif",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7a8bd078": {
+    "display_name": "S Gopal",
+    "full_name": "Shreyas Gopal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7b44eb3e": {
+    "display_name": "Shivang Kumar",
+    "full_name": "Shivang Kumar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7b679de5": {
+    "display_name": "Kartik Sharma",
+    "full_name": "Kartik Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7bb62642": {
+    "display_name": "Anirudh Singh",
+    "full_name": "Anirudh Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7bf96684": {
+    "display_name": "OA Shah",
+    "full_name": "Owais Shah",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7c390b03": {
+    "display_name": "RA Shaikh",
+    "full_name": "Rahil Shaikh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7c3b3b78": {
+    "display_name": "VG Arora",
+    "full_name": "Vaibhav Arora",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7c3c0337": {
+    "display_name": "Auqib Nabi",
+    "full_name": "Auqib Nabi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7c503806": {
+    "display_name": "J Botha",
+    "full_name": "Johan Botha",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7c7d63a2": {
+    "display_name": "AJ Tye",
+    "full_name": "Andrew Tye",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7ca5e05d": {
+    "display_name": "RS Bopara",
+    "full_name": "Ravi Bopara",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7d3720ba": {
+    "display_name": "RR Bhatkal",
+    "full_name": "Rajoo Bhatkal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7d3937ed": {
+    "display_name": "DJ Thornely",
+    "full_name": "Dominic Thornely",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7d415ea5": {
+    "display_name": "RT Ponting",
+    "full_name": "Ricky Ponting",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7d92277a": {
+    "display_name": "Mujeeb Ur Rahman",
+    "full_name": "Mujeeb Ur Rahman",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7daedf2f": {
+    "display_name": "KB Arun Karthik",
+    "full_name": "Arun Karthik",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7dc35884": {
+    "display_name": "Shakib Al Hasan",
+    "full_name": "Shakib Al Hasan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7dcb9bc9": {
+    "display_name": "M Shahrukh Khan",
+    "full_name": "Shahrukh Khan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "7eae4418": {
+    "display_name": "Misbah-ul-Haq",
+    "full_name": "Misbah-ul-Haq",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "7f048519": {
+    "display_name": "DJ Willey",
+    "full_name": "David Willey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "800d2d97": {
+    "display_name": "JM Sharma",
+    "full_name": "Jitesh Sharma",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "808f425a": {
+    "display_name": "JP Faulkner",
+    "full_name": "James Faulkner",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "80b2fb19": {
+    "display_name": "Prince Yadav",
+    "full_name": "Prince Yadav",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "81049310": {
+    "display_name": "J Yadav",
+    "full_name": "Jayant Yadav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "81c08fa3": {
+    "display_name": "Umran Malik",
+    "full_name": "Umran Malik",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "81c36ee9": {
+    "display_name": "M Jansen",
+    "full_name": "Marco Jansen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8291f939": {
+    "display_name": "AL Menaria",
+    "full_name": "Ashok Menaria",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "82c10dac": {
+    "display_name": "Abhinandan Singh",
+    "full_name": "Abhinandan Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "8361e524": {
+    "display_name": "SSB Magala",
+    "full_name": "Sisanda Magala",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "83c3e8e3": {
+    "display_name": "SH Johnson",
+    "full_name": "Spencer Johnson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "844e79d1": {
+    "display_name": "D Brevis",
+    "full_name": "Dewald Brevis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "84d9c311": {
+    "display_name": "Ashutosh Sharma",
+    "full_name": "Ashutosh Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "855a210c": {
+    "display_name": "AP Tare",
+    "full_name": "Aditya Tare",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "85aae393": {
+    "display_name": "Iqbal Abdulla",
+    "full_name": "Iqbal Abdulla",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "85b3fab2": {
+    "display_name": "T Stubbs",
+    "full_name": "Tristan Stubbs",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "85e0cf10": {
+    "display_name": "M Prasidh Krishna",
+    "full_name": "Prasidh Krishna",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "85ec8e33": {
+    "display_name": "SS Iyer",
+    "full_name": "Shreyas Iyer",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "864c199e": {
+    "display_name": "AC Voges",
+    "full_name": "Adam Voges",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "86ae8ef2": {
+    "display_name": "MB Parmar",
+    "full_name": "Monish Parmar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "86dc8f2e": {
+    "display_name": "JH Kallis",
+    "full_name": "Jacques Kallis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "871e9faf": {
+    "display_name": "Basil Thampi",
+    "full_name": "Basil Thampi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "872b03f7": {
+    "display_name": "A Badoni",
+    "full_name": "Ayush Badoni",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "87e562a9": {
+    "display_name": "DJ Bravo",
+    "full_name": "Dwayne Bravo",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "881a9bdd": {
+    "display_name": "S Chanderpaul",
+    "full_name": "Shivnarine Chanderpaul",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "888e32bf": {
+    "display_name": "Abdur Razzak",
+    "full_name": "Abdur Razzak",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "88fccd6c": {
+    "display_name": "SM Pollock",
+    "full_name": "Shaun Pollock",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "890946a0": {
+    "display_name": "NV Ojha",
+    "full_name": "Naman Ojha",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "890de8cb": {
+    "display_name": "Gagandeep Singh",
+    "full_name": "Gagandeep Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "896d78ad": {
+    "display_name": "AD Mathews",
+    "full_name": "Angelo Mathews",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8998a68f": {
+    "display_name": "Sumit Kumar",
+    "full_name": "Sumit Kumar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "89f64c19": {
+    "display_name": "LMP Simmons",
+    "full_name": "Lendl Simmons",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8a668774": {
+    "display_name": "Shoaib Ahmed",
+    "full_name": "Shoaib Ahmed",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "8abdf100": {
+    "display_name": "CJ Anderson",
+    "full_name": "Corey Anderson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8ac93ca2": {
+    "display_name": "P Chopra",
+    "full_name": "Prashant Chopra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8b3e9c7c": {
+    "display_name": "PP Shaw",
+    "full_name": "Prithvi Shaw",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8b5b6769": {
+    "display_name": "Harbhajan Singh",
+    "full_name": "Harbhajan Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "8b9704ae": {
+    "display_name": "L Ablish",
+    "full_name": "Love Ablish",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8ba8195d": {
+    "display_name": "V Sehwag",
+    "full_name": "Virender Sehwag",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8cf9814c": {
+    "display_name": "Mohammed Shami",
+    "full_name": "Mohammed Shami",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "8d2c70ad": {
+    "display_name": "Kuldeep Yadav",
+    "full_name": "Kuldeep Yadav",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "8d92a2c3": {
+    "display_name": "MA Wood",
+    "full_name": "Mark Wood",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8db7f47f": {
+    "display_name": "RJW Topley",
+    "full_name": "Reece Topley",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8dc152d1": {
+    "display_name": "D Jansen",
+    "full_name": "Duan Jansen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8e514b4c": {
+    "display_name": "Abdul Samad",
+    "full_name": "Abdul Samad",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "8ee36b18": {
+    "display_name": "P Nissanka",
+    "full_name": "Pathum Nissanka",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "8f6dd463": {
+    "display_name": "Azmatullah Omarzai",
+    "full_name": "Azmatullah Omarzai",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "8fd1a8f5": {
+    "display_name": "DW Steyn",
+    "full_name": "Dale Steyn",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9061a703": {
+    "display_name": "J Little",
+    "full_name": "Joshua Little",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "90de905a": {
+    "display_name": "K Gowtham",
+    "full_name": "Krishnappa Gowtham",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "90edaaa9": {
+    "display_name": "S Rana",
+    "full_name": "Sachin Rana",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9170ff49": {
+    "display_name": "Parvez Rasool",
+    "full_name": "Parvez Rasool",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "919a3be2": {
+    "display_name": "RR Pant",
+    "full_name": "Rishabh Pant",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "91a4a398": {
+    "display_name": "Z Khan",
+    "full_name": "Zaheer Khan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "91b9300b": {
+    "display_name": "UA Birla",
+    "full_name": "Udit Birla",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "91ffa6c6": {
+    "display_name": "JD Ryder",
+    "full_name": "Jesse Ryder",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9219eff0": {
+    "display_name": "JDS Neesham",
+    "full_name": "James Neesham",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "92500ad5": {
+    "display_name": "SS Mishra",
+    "full_name": "Sushant Mishra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "926c7443": {
+    "display_name": "SU Parakh",
+    "full_name": "Sahil Parakh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "92aeac25": {
+    "display_name": "AD Hales",
+    "full_name": "Alex Hales",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9385de2e": {
+    "display_name": "SS Prabhudessai",
+    "full_name": "Suyash Prabhudessai",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "93a17209": {
+    "display_name": "VY Mahesh",
+    "full_name": "Yo Mahesh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "93b4fc78": {
+    "display_name": "MK Pandey",
+    "full_name": "Manish Pandey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9418198b": {
+    "display_name": "P Simran Singh",
+    "full_name": "Simran Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "94253925": {
+    "display_name": "GH Vihari",
+    "full_name": "Hanuma Vihari",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "943fd425": {
+    "display_name": "I Malhotra",
+    "full_name": "Ishan Malhotra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9440ef41": {
+    "display_name": "Suyash Sharma",
+    "full_name": "Suyash Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "944533a5": {
+    "display_name": "KK Nair",
+    "full_name": "Karun Nair",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "94bc776b": {
+    "display_name": "D Kalyankrishna",
+    "full_name": "Doddapaneni Kalyankrishna",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "94d7f855": {
+    "display_name": "C de Grandhomme",
+    "full_name": "Colin de Grandhomme",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "94eac556": {
+    "display_name": "CJ McKay",
+    "full_name": "Clint McKay",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "957532de": {
+    "display_name": "S Aravind",
+    "full_name": "Sreenath Aravind",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "95a2ea61": {
+    "display_name": "S Anirudha",
+    "full_name": "Anirudha Srikkanth",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9601c534": {
+    "display_name": "SD Lad",
+    "full_name": "Siddhesh Lad",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "96fd40ae": {
+    "display_name": "A Nehra",
+    "full_name": "Ashish Nehra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "970ddd24": {
+    "display_name": "Suryansh Shedge",
+    "full_name": "Suryansh Shedge",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "97290faf": {
+    "display_name": "S Joseph",
+    "full_name": "Shamar Joseph",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "983f2f61": {
+    "display_name": "Swapnil Singh",
+    "full_name": "Swapnil Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "9868bc75": {
+    "display_name": "BMAJ Mendis",
+    "full_name": "Jeevan Mendis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "989889ff": {
+    "display_name": "JP Inglis",
+    "full_name": "Josh Inglis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "98ae73b1": {
+    "display_name": "PP Chawla",
+    "full_name": "Piyush Chawla",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "99258814": {
+    "display_name": "Gurnoor Brar",
+    "full_name": "Gurnoor Brar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "9948e262": {
+    "display_name": "HE van der Dussen",
+    "full_name": "Rassie van der Dussen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "99b202b3": {
+    "display_name": "A Chandila",
+    "full_name": "Ajit Chandila",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "99b75528": {
+    "display_name": "JC Buttler",
+    "full_name": "Jos Buttler",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "99d63244": {
+    "display_name": "KM Jadhav",
+    "full_name": "Kedar Jadhav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "99ed60f8": {
+    "display_name": "JPR Scantlebury-Searles",
+    "full_name": "Javon Searles",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9a0146b3": {
+    "display_name": "P Sahu",
+    "full_name": "Pardeep Sahu",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9a158001": {
+    "display_name": "Azhar Mahmood",
+    "full_name": "Azhar Mahmood",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "9a46c4e5": {
+    "display_name": "GD Phillips",
+    "full_name": "Glenn Phillips",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9a5f2863": {
+    "display_name": "Mohit Rathee",
+    "full_name": "Mohit Rathee",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "9a963804": {
+    "display_name": "LE Plunkett",
+    "full_name": "Liam Plunkett",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9ab63e7b": {
+    "display_name": "Mohammad Hafeez",
+    "full_name": "Mohammad Hafeez",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "9b4935c8": {
+    "display_name": "CJ Ferguson",
+    "full_name": "Callum Ferguson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9b6e1b3f": {
+    "display_name": "J Fraser-McGurk",
+    "full_name": "Jake Fraser-McGurk",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9ca68676": {
+    "display_name": "AM Ghazanfar",
+    "full_name": "Allah Mohammad Ghazanfar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9caf69a1": {
+    "display_name": "WG Jacks",
+    "full_name": "Will Jacks",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9d430b40": {
+    "display_name": "SP Narine",
+    "full_name": "Sunil Narine",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9d704f6f": {
+    "display_name": "SZ Mulani",
+    "full_name": "Shams Mulani",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9d80c5e1": {
+    "display_name": "S Nadeem",
+    "full_name": "Shahbaz Nadeem",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9e6032fa": {
+    "display_name": "DV Malewar",
+    "full_name": "Danish Malewar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9e7225b0": {
+    "display_name": "Saurav Chauhan",
+    "full_name": "Saurav Chauhan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "9eb1455b": {
+    "display_name": "NT Ellis",
+    "full_name": "Nathan Ellis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9f77963a": {
+    "display_name": "Gulbadin Naib",
+    "full_name": "Gulbudeen Naib",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9f961c14": {
+    "display_name": "Joginder Sharma",
+    "full_name": "Joginder Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "9fc0ef64": {
+    "display_name": "PJ Sangwan",
+    "full_name": "Pradeep Sangwan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "9ff100a6": {
+    "display_name": "RS Gavaskar",
+    "full_name": "Rohan Gavaskar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a03bba42": {
+    "display_name": "T Shamsi",
+    "full_name": "Tabraiz Shamsi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a12e1d51": {
+    "display_name": "SL Malinga",
+    "full_name": "Lasith Malinga",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a1d053dd": {
+    "display_name": "SS Cottrell",
+    "full_name": "Sheldon Cottrell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a1d95bd8": {
+    "display_name": "LB Williams",
+    "full_name": "Lizaad Williams",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a1f1829d": {
+    "display_name": "K Goel",
+    "full_name": "Karan Goel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a24be938": {
+    "display_name": "VR Iyer",
+    "full_name": "Venkatesh Iyer",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a2870fb7": {
+    "display_name": "NK Patel",
+    "full_name": "Niraj Patel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a2f46292": {
+    "display_name": "KK Ahmed",
+    "full_name": "Khaleel Ahmed",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a316d663": {
+    "display_name": "GC Viljoen",
+    "full_name": "Hardus Viljoen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a343262c": {
+    "display_name": "JE Root",
+    "full_name": "Joe Root",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a386e91b": {
+    "display_name": "PD Collingwood",
+    "full_name": "Paul Collingwood",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a3b0600d": {
+    "display_name": "Aniket Verma",
+    "full_name": "Aniket Verma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "a3ecf01f": {
+    "display_name": "RS Sodhi",
+    "full_name": "Reetinder Singh Sodhi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a457cfb5": {
+    "display_name": "Mayank Dagar",
+    "full_name": "Mayank Dagar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "a45a5e8d": {
+    "display_name": "AM Nayar",
+    "full_name": "Abhishek Nayar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a4cc73aa": {
+    "display_name": "SV Samson",
+    "full_name": "Sanju Samson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a4e37e47": {
+    "display_name": "S Dube",
+    "full_name": "Shivam Dube",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a757b0d8": {
+    "display_name": "KA Pollard",
+    "full_name": "Kieron Pollard",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a76d10ba": {
+    "display_name": "TM Srivastava",
+    "full_name": "Tanmay Srivastava",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a7c226e1": {
+    "display_name": "FH Edwards",
+    "full_name": "Fidel Edwards",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a818c1be": {
+    "display_name": "TA Boult",
+    "full_name": "Trent Boult",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a84468fe": {
+    "display_name": "DJ Jacobs",
+    "full_name": "Davy Jacobs",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a90e53ec": {
+    "display_name": "MW Short",
+    "full_name": "Matthew Short",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a97c8ec2": {
+    "display_name": "PWH de Silva",
+    "full_name": "Wanindu Hasaranga",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a9da7784": {
+    "display_name": "KJ Abbott",
+    "full_name": "Kyle Abbott",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "a9fd84fb": {
+    "display_name": "M Markande",
+    "full_name": "Mayank Markande",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "aa5d8c9e": {
+    "display_name": "A Tomar",
+    "full_name": "Abhijeet Tomar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "aa8d28ae": {
+    "display_name": "D Wiese",
+    "full_name": "David Wiese",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "aaa1b522": {
+    "display_name": "TL Suman",
+    "full_name": "Tirumalasetti Suman",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "aad0c365": {
+    "display_name": "Nithish Kumar Reddy",
+    "full_name": "Nitish Kumar Reddy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ab89348d": {
+    "display_name": "MF Maharoof",
+    "full_name": "Farveez Maharoof",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "abb83e27": {
+    "display_name": "JM Bairstow",
+    "full_name": "Jonny Bairstow",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "abfeb126": {
+    "display_name": "M Kartik",
+    "full_name": "Murali Kartik",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ac5ae4af": {
+    "display_name": "I Udana",
+    "full_name": "Isuru Udana",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "acc1aeda": {
+    "display_name": "SP Jackson",
+    "full_name": "Sheldon Jackson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "acd4f5dc": {
+    "display_name": "DP Vijaykumar",
+    "full_name": "Paidikalva Vijaykumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "acdc62f5": {
+    "display_name": "A Nortje",
+    "full_name": "Anrich Nortje",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "acee4cc4": {
+    "display_name": "Imran Tahir",
+    "full_name": "Imran Tahir",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ad3b6e95": {
+    "display_name": "Abishek Porel",
+    "full_name": "Abishek Porel",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ad427b5c": {
+    "display_name": "Lalit Yadav",
+    "full_name": "Lalit Yadav",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ad9c32a2": {
+    "display_name": "DJ Malan",
+    "full_name": "Dawid Malan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ada15e88": {
+    "display_name": "PSP Handscomb",
+    "full_name": "Peter Handscomb",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "addbde6c": {
+    "display_name": "N Saini",
+    "full_name": "Nitin Saini",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "addfb70e": {
+    "display_name": "SW Tait",
+    "full_name": "Shaun Tait",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ade90de7": {
+    "display_name": "S Midhun",
+    "full_name": "Sudhesan Midhun",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ae091d39": {
+    "display_name": "SA Asnodkar",
+    "full_name": "Swapnil Asnodkar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ae78bc32": {
+    "display_name": "MS Gony",
+    "full_name": "Manpreet Gony",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "aedc3b7c": {
+    "display_name": "NS Naik",
+    "full_name": "Nikhil Naik",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "af2c687b": {
+    "display_name": "C Munro",
+    "full_name": "Colin Munro",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "af7dadf7": {
+    "display_name": "B Akhil",
+    "full_name": "Balachandra Akhil",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "afa7e784": {
+    "display_name": "MS Wade",
+    "full_name": "Matthew Wade",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "afe3355a": {
+    "display_name": "AR Bawne",
+    "full_name": "Ankit Bawne",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b0482a1d": {
+    "display_name": "Tilak Varma",
+    "full_name": "Tilak Varma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "b0946605": {
+    "display_name": "AS Joseph",
+    "full_name": "Alzarri Joseph",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b0c772ee": {
+    "display_name": "BJ Haddin",
+    "full_name": "Brad Haddin",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b0f2baf4": {
+    "display_name": "Sanvir Singh",
+    "full_name": "Sanvir Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "b1451597": {
+    "display_name": "LR Shukla",
+    "full_name": "Laxmi Ratan Shukla",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b17e2f24": {
+    "display_name": "KL Rahul",
+    "full_name": "KL Rahul",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "b1ad996b": {
+    "display_name": "MP Yadav",
+    "full_name": "Mayank Yadav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b2570b38": {
+    "display_name": "RV Gomez",
+    "full_name": "Raiphi Gomez",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b274dbbd": {
+    "display_name": "ER Dwivedi",
+    "full_name": "Eklavya Dwivedi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b2a79f17": {
+    "display_name": "B Laughlin",
+    "full_name": "Ben Laughlin",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b2ae53f5": {
+    "display_name": "T Thushara",
+    "full_name": "Thilan Thushara",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b2b23612": {
+    "display_name": "RG More",
+    "full_name": "Ronit More",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b2b4f545": {
+    "display_name": "A Mhatre",
+    "full_name": "Ayush Mhatre",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b2b50355": {
+    "display_name": "L Balaji",
+    "full_name": "Lakshmipathy Balaji",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b410bd3d": {
+    "display_name": "S Lamichhane",
+    "full_name": "Sandeep Lamichhane",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b483905d": {
+    "display_name": "Akash Singh",
+    "full_name": "Akash Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "b4b99816": {
+    "display_name": "Shubman Gill",
+    "full_name": "Shubman Gill",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "b4f5c2d9": {
+    "display_name": "KL Nagarkoti",
+    "full_name": "Kamlesh Nagarkoti",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b51f72a5": {
+    "display_name": "SS Agarwal",
+    "full_name": "Shubham Agarwal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b52ffbbd": {
+    "display_name": "FA Allen",
+    "full_name": "Fabian Allen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b552a935": {
+    "display_name": "AC Thomas",
+    "full_name": "Alfonso Thomas",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b56dc5f7": {
+    "display_name": "BE Hendricks",
+    "full_name": "Beuran Hendricks",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b5797845": {
+    "display_name": "Priyansh Arya",
+    "full_name": "Priyansh Arya",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "b57f8a9a": {
+    "display_name": "BJ Hodge",
+    "full_name": "Brad Hodge",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b5da6c24": {
+    "display_name": "PA Patel",
+    "full_name": "Parthiv Patel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b61a3e1a": {
+    "display_name": "LRPL Taylor",
+    "full_name": "Ross Taylor",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b63ab531": {
+    "display_name": "LA Pomersbach",
+    "full_name": "Luke Pomersbach",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b63e358a": {
+    "display_name": "RK Bhui",
+    "full_name": "Ricky Bhui",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b681e71e": {
+    "display_name": "GJ Maxwell",
+    "full_name": "Glenn Maxwell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b69e69ed": {
+    "display_name": "AA Noffke",
+    "full_name": "Ashley Noffke",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b720a5d6": {
+    "display_name": "DB Ravi Teja",
+    "full_name": "Dwaraka Ravi Teja",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b822e99c": {
+    "display_name": "NB Singh",
+    "full_name": "Nathu Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b8527c3d": {
+    "display_name": "Rasikh Salam",
+    "full_name": "Rasikh Salam",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "b8a55852": {
+    "display_name": "BB McCullum",
+    "full_name": "Brendon McCullum",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b8d490fd": {
+    "display_name": "AJ Finch",
+    "full_name": "Aaron Finch",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b970a03f": {
+    "display_name": "M Klinger",
+    "full_name": "Michael Klinger",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "b9be6507": {
+    "display_name": "AS Yadav",
+    "full_name": "Arjun Yadav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ba5e1069": {
+    "display_name": "R Ravindra",
+    "full_name": "Rachin Ravindra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ba607b88": {
+    "display_name": "V Kohli",
+    "full_name": "Virat Kohli",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ba6b2f91": {
+    "display_name": "RA Bawa",
+    "full_name": "Raj Angad Bawa",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bae11797": {
+    "display_name": "Y Gnaneswara Rao",
+    "full_name": "Gnaneshwara Rao",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bafd0398": {
+    "display_name": "R Minz",
+    "full_name": "Robin Minz",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bb18be76": {
+    "display_name": "SK Warne",
+    "full_name": "Shane Warne",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bb345e0b": {
+    "display_name": "G Gambhir",
+    "full_name": "Gautam Gambhir",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bb351c23": {
+    "display_name": "MM Ali",
+    "full_name": "Moeen Ali",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bb965e9a": {
+    "display_name": "PK Garg",
+    "full_name": "Priyam Garg",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bbd41817": {
+    "display_name": "AD Russell",
+    "full_name": "Andre Russell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bcce309e": {
+    "display_name": "WPUJC Vaas",
+    "full_name": "Chaminda Vaas",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bcf325d2": {
+    "display_name": "Dhruv Jurel",
+    "full_name": "Dhruv Jurel",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "bd17b45f": {
+    "display_name": "STR Binny",
+    "full_name": "Stuart Binny",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bd54eef5": {
+    "display_name": "N Jagadeesan",
+    "full_name": "Narayan Jagadeesan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bd77eb62": {
+    "display_name": "A Symonds",
+    "full_name": "Andrew Symonds",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bdadf7da": {
+    "display_name": "JL Denly",
+    "full_name": "Joe Denly",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "be24ead0": {
+    "display_name": "Ramandeep Singh",
+    "full_name": "Ramandeep Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "be869ccf": {
+    "display_name": "GHS Garton",
+    "full_name": "George Garton",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bf74b130": {
+    "display_name": "FH Allen",
+    "full_name": "Finn Allen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "bff458c6": {
+    "display_name": "AA Bilakhia",
+    "full_name": "Azhar Bilakhia",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c03c6200": {
+    "display_name": "DJG Sammy",
+    "full_name": "Darren Sammy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c03e2850": {
+    "display_name": "M Vohra",
+    "full_name": "Manan Vohra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c03f1114": {
+    "display_name": "KD Karthik",
+    "full_name": "Dinesh Karthik",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c05edf8e": {
+    "display_name": "Harpreet Brar",
+    "full_name": "Harpreet Brar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c0c411cb": {
+    "display_name": "Naveen-ul-Haq",
+    "full_name": "Naveen-ul-Haq",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c15e2193": {
+    "display_name": "FY Fazal",
+    "full_name": "Faiz Fazal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c16d4035": {
+    "display_name": "SW Billings",
+    "full_name": "Sam Billings",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c18496e1": {
+    "display_name": "Bipul Sharma",
+    "full_name": "Bipul Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c1e53c3f": {
+    "display_name": "R Smaran",
+    "full_name": "Smaran Ravichandran",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c24a2c5d": {
+    "display_name": "S Tyagi",
+    "full_name": "Sudeep Tyagi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c27b5a0e": {
+    "display_name": "PVSN Raju",
+    "full_name": "Satyanarayana Raju",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c28e9f12": {
+    "display_name": "Tejas Baroka",
+    "full_name": "Tejas Baroka",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c2dd89ea": {
+    "display_name": "BR Sharath",
+    "full_name": "BR Sharath",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c33d8116": {
+    "display_name": "Mohsin Khan",
+    "full_name": "Mohsin Khan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c38d3503": {
+    "display_name": "Shivam Mavi",
+    "full_name": "Shivam Mavi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c3a96caf": {
+    "display_name": "Mandeep Singh",
+    "full_name": "Mandeep Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c3c92b42": {
+    "display_name": "RS Hangargekar",
+    "full_name": "Rajvardhan Hangargekar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c3d1402f": {
+    "display_name": "RP Singh",
+    "full_name": "R. P. Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c3d35165": {
+    "display_name": "JA Morkel",
+    "full_name": "Albie Morkel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c404f58a": {
+    "display_name": "DP Nannes",
+    "full_name": "Dirk Nannes",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c42aaf71": {
+    "display_name": "M Manhas",
+    "full_name": "Mithun Manhas",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c4487b84": {
+    "display_name": "AB de Villiers",
+    "full_name": "AB de Villiers",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c5aef772": {
+    "display_name": "R Shepherd",
+    "full_name": "Romario Shepherd",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c6097d68": {
+    "display_name": "O Thomas",
+    "full_name": "Oshane Thomas",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c64c2443": {
+    "display_name": "J Syed Mohammad",
+    "full_name": "Syed Mohammed",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c654af19": {
+    "display_name": "R McLaren",
+    "full_name": "Ryan McLaren",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c695b423": {
+    "display_name": "PH Solanki",
+    "full_name": "Prashant Solanki",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c69a7b5c": {
+    "display_name": "AS Raut",
+    "full_name": "Abhishek Raut",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c740ea83": {
+    "display_name": "RM Patidar",
+    "full_name": "Rajat Patidar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c7a995d3": {
+    "display_name": "R Sai Kishore",
+    "full_name": "Ravisrinivasan Sai Kishore",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c8179c68": {
+    "display_name": "SB Jakati",
+    "full_name": "Shadab Jakati",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c8f5f961": {
+    "display_name": "Anuj Rawat",
+    "full_name": "Anuj Rawat",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "c96f6ac5": {
+    "display_name": "PWA Mulder",
+    "full_name": "Wiaan Mulder",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c995d726": {
+    "display_name": "CA Ingram",
+    "full_name": "Colin Ingram",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c9cac448": {
+    "display_name": "T Mishra",
+    "full_name": "Tanmay Mishra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "c9d33ef5": {
+    "display_name": "RV Pawar",
+    "full_name": "Rajesh Pawar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "caa89a48": {
+    "display_name": "SS Sarkar",
+    "full_name": "Sourav Sarkar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cad00a4d": {
+    "display_name": "RR Rossouw",
+    "full_name": "Rilee Rossouw",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "caf69bf7": {
+    "display_name": "DR Sams",
+    "full_name": "Daniel Sams",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cb9b8664": {
+    "display_name": "W O'Rourke",
+    "full_name": "William O’Rourke",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cbf58a86": {
+    "display_name": "SK Rasheed",
+    "full_name": "Shaik Rasheed",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cc1e8c68": {
+    "display_name": "UT Yadav",
+    "full_name": "Umesh Yadav",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cc61ee8f": {
+    "display_name": "Gurjapneet Singh",
+    "full_name": "Gurjapneet Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "cc777ffa": {
+    "display_name": "Abdul Basith",
+    "full_name": "Abdul Basith",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "cca50cd6": {
+    "display_name": "LJ Wright",
+    "full_name": "Luke Wright",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cd8d2859": {
+    "display_name": "DG Nalkande",
+    "full_name": "Darshan Nalkande",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cdc6bdba": {
+    "display_name": "S Sandeep Warrier",
+    "full_name": "Sandeep Warrier",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ce4cc4d5": {
+    "display_name": "R Ninan",
+    "full_name": "Ryan Ninan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ce794613": {
+    "display_name": "T Natarajan",
+    "full_name": "Thangarasu Natarajan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ce820073": {
+    "display_name": "Sandeep Sharma",
+    "full_name": "Sandeep Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "cedc1d9a": {
+    "display_name": "P Suyal",
+    "full_name": "Pawan Suyal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cf0ccafa": {
+    "display_name": "M Siddharth",
+    "full_name": "M Siddharth",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "cf59b3f0": {
+    "display_name": "Urvil Patel",
+    "full_name": "Urvil Patel",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "cf73ad76": {
+    "display_name": "JEC Franklin",
+    "full_name": "James Franklin",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cfa4bd2b": {
+    "display_name": "Y Prithvi Raj",
+    "full_name": "Prithvi Raj",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "cfad138c": {
+    "display_name": "CK Kapugedera",
+    "full_name": "Chamara Kapugedera",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d014d5ac": {
+    "display_name": "SE Rutherford",
+    "full_name": "Sherfane Rutherford",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d027ba9f": {
+    "display_name": "KS Williamson",
+    "full_name": "Kane Williamson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d0513f63": {
+    "display_name": "CL White",
+    "full_name": "Cameron White",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d167edd3": {
+    "display_name": "SM Boland",
+    "full_name": "Scott Boland",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d18f9182": {
+    "display_name": "DPMD Jayawardene",
+    "full_name": "Mahela Jayawardene",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d1a60072": {
+    "display_name": "N Wadhera",
+    "full_name": "Nehal Wadhera",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d1c36f5c": {
+    "display_name": "JJ Roy",
+    "full_name": "Jason Roy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d1c94b25": {
+    "display_name": "CK Langeveldt",
+    "full_name": "Charl Langeveldt",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d2340a43": {
+    "display_name": "Anand Rajan",
+    "full_name": "Anand Rajan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "d2a6c0e6": {
+    "display_name": "EJG Morgan",
+    "full_name": "Eoin Morgan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d2a989fc": {
+    "display_name": "DS Kulkarni",
+    "full_name": "Dhawal Kulkarni",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d2c2b2d5": {
+    "display_name": "SR Tendulkar",
+    "full_name": "Sachin Tendulkar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d2d4bb0a": {
+    "display_name": "TR Birt",
+    "full_name": "Travis Birt",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d3611425": {
+    "display_name": "LI Meriwala",
+    "full_name": "Lukman Meriwala",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d3a3e82d": {
+    "display_name": "AB Barath",
+    "full_name": "Adrian Barath",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d45c29b1": {
+    "display_name": "Ashwani Kumar",
+    "full_name": "Ashwani Kumar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "d4d929b0": {
+    "display_name": "V Kaverappa",
+    "full_name": "Vidwath Kaverappa",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d4eef961": {
+    "display_name": "M de Lange",
+    "full_name": "Marchant de Lange",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d4f9dbd4": {
+    "display_name": "CA Pujara",
+    "full_name": "Cheteshwar Pujara",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d5130a30": {
+    "display_name": "B Sai Sudharsan",
+    "full_name": "Sai Sudharsan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d621b427": {
+    "display_name": "Musheer Khan",
+    "full_name": "Musheer Khan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "d67d5f00": {
+    "display_name": "DA Miller",
+    "full_name": "David Miller",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d68e7f48": {
+    "display_name": "R Rampaul",
+    "full_name": "Ravi Rampaul",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d7017798": {
+    "display_name": "A Raghuvanshi",
+    "full_name": "Angkrish Raghuvanshi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d718440b": {
+    "display_name": "V Pratap Singh",
+    "full_name": "Veer Pratap Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d7423da1": {
+    "display_name": "S Arora",
+    "full_name": "Simarjeet Singh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d7a57f75": {
+    "display_name": "D du Preez",
+    "full_name": "Dillon du Preez",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d7b3a420": {
+    "display_name": "Jaskaran Singh",
+    "full_name": "Jaskaran Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "d7c6af50": {
+    "display_name": "DL Vettori",
+    "full_name": "Daniel Vettori",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d84378a4": {
+    "display_name": "M Kaif",
+    "full_name": "Mohammad Kaif",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d8699ab7": {
+    "display_name": "ML Hayden",
+    "full_name": "Matthew Hayden",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d872f52a": {
+    "display_name": "LA Carseldine",
+    "full_name": "Lee Carseldine",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d8b2f218": {
+    "display_name": "BB Sran",
+    "full_name": "Brainder Sran",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d8d67045": {
+    "display_name": "Akshat Raghuwanshi",
+    "full_name": "Akshat Raghuwanshi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "d9273ee7": {
+    "display_name": "MP Stoinis",
+    "full_name": "Marcus Stoinis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "d92e42f5": {
+    "display_name": "KP Appanna",
+    "full_name": "KP Appanna",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "da934ee8": {
+    "display_name": "MK Lomror",
+    "full_name": "Mahipal Lomror",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dadbdb68": {
+    "display_name": "JA Duffy",
+    "full_name": "Jacob Duffy",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "db31895a": {
+    "display_name": "AS Rajpoot",
+    "full_name": "Ankit Rajpoot",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "db584dad": {
+    "display_name": "CH Gayle",
+    "full_name": "Chris Gayle",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dbc50253": {
+    "display_name": "AP Dole",
+    "full_name": "Aditya Dole",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dbe50b21": {
+    "display_name": "HH Pandya",
+    "full_name": "Hardik Pandya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dc4686e6": {
+    "display_name": "BA Bhatt",
+    "full_name": "Bhargav Bhatt",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dc9dd038": {
+    "display_name": "Sachin Baby",
+    "full_name": "Sachin Baby",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "dcce6f09": {
+    "display_name": "DA Warner",
+    "full_name": "David Warner",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dce2019b": {
+    "display_name": "F Behardien",
+    "full_name": "Farhaan Behardien",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dcf81436": {
+    "display_name": "S Kaul",
+    "full_name": "Siddarth Kaul",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dd09ff8e": {
+    "display_name": "B Lee",
+    "full_name": "Brett Lee",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dd7e9b3b": {
+    "display_name": "YV Dhull",
+    "full_name": "Yash Dhull",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ddb00822": {
+    "display_name": "P Prasanth",
+    "full_name": "Padmanabhan Prasanth",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ddc0828d": {
+    "display_name": "A Flintoff",
+    "full_name": "Andrew Flintoff",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dddca1d6": {
+    "display_name": "SB Wagh",
+    "full_name": "Shrikant Wagh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dded65e7": {
+    "display_name": "IR Jaggi",
+    "full_name": "Ishank Jaggi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "de4b0555": {
+    "display_name": "R Shukla",
+    "full_name": "Rahul Shukla",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "de7d833e": {
+    "display_name": "D Madushanka",
+    "full_name": "Dilshan Madushanka",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "de8cce37": {
+    "display_name": "VVS Laxman",
+    "full_name": "VVS Laxman",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "de8d3876": {
+    "display_name": "M Rawat",
+    "full_name": "Mahesh Rawat",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dec8e038": {
+    "display_name": "J Theron",
+    "full_name": "Rusty Theron",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ded9240e": {
+    "display_name": "PJ Cummins",
+    "full_name": "Pat Cummins",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dee07622": {
+    "display_name": "RS Ghosh",
+    "full_name": "Rishabh Ghosh",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "df064e1a": {
+    "display_name": "Ravi Bishnoi",
+    "full_name": "Ravi Bishnoi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "df5a6881": {
+    "display_name": "DP Conway",
+    "full_name": "Devon Conway",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "dfc4d8b5": {
+    "display_name": "KW Richardson",
+    "full_name": "Kane Richardson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e0351c86": {
+    "display_name": "DNT Zoysa",
+    "full_name": "Nuwan Zoysa",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e03b66ec": {
+    "display_name": "Mohammad Asif",
+    "full_name": "Mohammad Asif",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "e0407c01": {
+    "display_name": "IC Pandey",
+    "full_name": "Ishwar Pandey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e087956b": {
+    "display_name": "BA Stokes",
+    "full_name": "Ben Stokes",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e148e6bd": {
+    "display_name": "PR Veer",
+    "full_name": "Prashant Veer",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e186f49c": {
+    "display_name": "Mashrafe Mortaza",
+    "full_name": "Mashrafe Bin Mortaza",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e1b9f3a9": {
+    "display_name": "BJ Dwarshuis",
+    "full_name": "Ben Dwarshuis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e1d1b294": {
+    "display_name": "HH Gibbs",
+    "full_name": "Herschelle Gibbs",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e1d9ae9c": {
+    "display_name": "Shivam Singh",
+    "full_name": "Shivam Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "e249fdaa": {
+    "display_name": "A Chopra",
+    "full_name": "Aakash Chopra",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e2db2409": {
+    "display_name": "M Ashwin",
+    "full_name": "Murugan Ashwin",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e32d22f6": {
+    "display_name": "Pankaj Singh",
+    "full_name": "Pankaj Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "e342e5fb": {
+    "display_name": "CR Brathwaite",
+    "full_name": "Carlos Brathwaite",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e3851766": {
+    "display_name": "KS Rathore",
+    "full_name": "Kunal Singh Rathore",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e38bce7a": {
+    "display_name": "MG Bracewell",
+    "full_name": "Michael Bracewell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e412cb64": {
+    "display_name": "HF Gurney",
+    "full_name": "Harry Gurney",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e48a4814": {
+    "display_name": "Krish Bhagat",
+    "full_name": "Krish Bhagat",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "e4a0deae": {
+    "display_name": "MJ Santner",
+    "full_name": "Mitchell Santner",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e4cdf230": {
+    "display_name": "AS Roy",
+    "full_name": "Anukul Roy priyansh Kumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e5437608": {
+    "display_name": "GF Linde",
+    "full_name": "George Linde",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e62dd25d": {
+    "display_name": "K Rabada",
+    "full_name": "Kagiso Rabada",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e66732f8": {
+    "display_name": "RD Rickelton",
+    "full_name": "Ryan Rickelton",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e798611a": {
+    "display_name": "HM Amla",
+    "full_name": "Hashim Amla",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e84ac20c": {
+    "display_name": "MJ Henry",
+    "full_name": "Matt Henry",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e86754b2": {
+    "display_name": "TK Curran",
+    "full_name": "Tom Curran",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e938e1bc": {
+    "display_name": "P Kumar",
+    "full_name": "Praveen Kumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e94915e6": {
+    "display_name": "SM Curran",
+    "full_name": "Sam Curran",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e96801ea": {
+    "display_name": "MS Bhandage",
+    "full_name": "Manoj Bhandage",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "e9c7f0d0": {
+    "display_name": "Fazalhaq Farooqi",
+    "full_name": "Fazalhaq Farooqi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ea0cdc12": {
+    "display_name": "BAW Mendis",
+    "full_name": "Ajantha Mendis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "eaa76d3c": {
+    "display_name": "C Green",
+    "full_name": "Cameron Green",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "eaa90ab4": {
+    "display_name": "P Dharmani",
+    "full_name": "Pankaj Dharmani",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "eade4650": {
+    "display_name": "DJ Mitchell",
+    "full_name": "Daryl Mitchell",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ebcfef83": {
+    "display_name": "Himmat Singh",
+    "full_name": "Himmat Singh",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ece7b6b3": {
+    "display_name": "PP Hinge",
+    "full_name": "Praful Hinge",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ed5a5510": {
+    "display_name": "P Dubey",
+    "full_name": "Praveen Dubey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "edb3d4f8": {
+    "display_name": "KC Cariappa",
+    "full_name": "KC Cariappa",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ee1b6c27": {
+    "display_name": "N Thushara",
+    "full_name": "Nuwan Thushara",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ee3dfa89": {
+    "display_name": "Sunny Gupta",
+    "full_name": "Sunny Gupta",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ee7d0c82": {
+    "display_name": "GD McGrath",
+    "full_name": "Glenn McGrath",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "eea6b7f1": {
+    "display_name": "SP Fleming",
+    "full_name": "Stephen Fleming",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "eef2536f": {
+    "display_name": "Avesh Khan",
+    "full_name": "Avesh Khan",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ef5da05c": {
+    "display_name": "AG Murtaza",
+    "full_name": "Ali Murtaza",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "efc04be7": {
+    "display_name": "Noor Ahmad",
+    "full_name": "Noor Ahmad",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "f088b960": {
+    "display_name": "SN Khan",
+    "full_name": "Sarfaraz Khan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f0af99a7": {
+    "display_name": "D Ferreira",
+    "full_name": "Donavon Ferreira",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f0f628c7": {
+    "display_name": "MM Patel",
+    "full_name": "Munaf Patel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f10e94c4": {
+    "display_name": "AD Nath",
+    "full_name": "Akshdeep Nath",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f12fe2a1": {
+    "display_name": "T Dahiya",
+    "full_name": "Tejasvi Dahiya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f18ba07f": {
+    "display_name": "Ankit Soni",
+    "full_name": "Ankit Soni",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "f19ccfad": {
+    "display_name": "Washington Sundar",
+    "full_name": "Washington Sundar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "f1f99156": {
+    "display_name": "TH David",
+    "full_name": "Tim David",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f21043a5": {
+    "display_name": "MDKJ Perera",
+    "full_name": "Kushal Janith Perera",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f233bbb4": {
+    "display_name": "ST Jayasuriya",
+    "full_name": "Sanath Jayasuriya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f24c6701": {
+    "display_name": "M Theekshana",
+    "full_name": "Mahesh Theekshana",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f24ca2ba": {
+    "display_name": "C Nanda",
+    "full_name": "Chetanya Nanda",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f29185a1": {
+    "display_name": "Abhishek Sharma",
+    "full_name": "Abhishek Sharma",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "f2c936d7": {
+    "display_name": "MJ Owen",
+    "full_name": "Mitchell Owen",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f3171936": {
+    "display_name": "BW Hilfenhaus",
+    "full_name": "Ben Hilfenhaus",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f3cb53a1": {
+    "display_name": "MV Boucher",
+    "full_name": "Mark Boucher",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f48cf4da": {
+    "display_name": "DT Patil",
+    "full_name": "Devraj Patil",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f4cb4f53": {
+    "display_name": "AP Majumdar",
+    "full_name": "Anustup Majumdar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f4f0fafd": {
+    "display_name": "B Sumanth",
+    "full_name": "Bodapati Sumanth",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f5180fe6": {
+    "display_name": "MG Johnson",
+    "full_name": "Mitchell Johnson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f5f18a18": {
+    "display_name": "S Randiv",
+    "full_name": "Suraj Randiv",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f62772e5": {
+    "display_name": "P Negi",
+    "full_name": "Pawan Negi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f663ef00": {
+    "display_name": "J Arunkumar",
+    "full_name": "J. Arunkumar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f6d8a7ab": {
+    "display_name": "K Kartikeya",
+    "full_name": "Kumar Kartikeya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f708a0bc": {
+    "display_name": "GB Hogg",
+    "full_name": "Brad Hogg",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f752db61": {
+    "display_name": "JL Pattinson",
+    "full_name": "James Pattinson",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f834dcfc": {
+    "display_name": "L Ngidi",
+    "full_name": "Lungi Ngidi",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f836b33d": {
+    "display_name": "T Kohler-Cadmore",
+    "full_name": "Tom Kohler-Cadmore",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f842c2cf": {
+    "display_name": "MJ Clarke",
+    "full_name": "Michael Clarke",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f846de6a": {
+    "display_name": "MN Samuels",
+    "full_name": "Marlon Samuels",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f89d3b11": {
+    "display_name": "Sameer Rizvi",
+    "full_name": "Sameer Rizvi",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "f986ca1a": {
+    "display_name": "HV Patel",
+    "full_name": "Harshal Patel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "f9e6e7ef": {
+    "display_name": "Shahbaz Ahmed",
+    "full_name": "Sahabaz Ahmed",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fa2f1dde": {
+    "display_name": "K Khejroliya",
+    "full_name": "Kulwant Khejroliya",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fa463154": {
+    "display_name": "AB Agarkar",
+    "full_name": "Ajit Agarkar",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "faa7365d": {
+    "display_name": "DR Shorey",
+    "full_name": "Dhruv Shorey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "facb9086": {
+    "display_name": "SD Chitnis",
+    "full_name": "Siddharth Chitnis",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fb24e76c": {
+    "display_name": "Monu Kumar",
+    "full_name": "Monu Kumar",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "fb2d1dda": {
+    "display_name": "N Rana",
+    "full_name": "Nitish Rana",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fb5f69e4": {
+    "display_name": "M Tiwari",
+    "full_name": "Madhav Tiwari",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fb66ce1f": {
+    "display_name": "CH Morris",
+    "full_name": "Chris Morris",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fb693839": {
+    "display_name": "S Ladda",
+    "full_name": "Sarabjit Ladda",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fcc21ace": {
+    "display_name": "A Kamboj",
+    "full_name": "Anshul Kamboj",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fd835ab3": {
+    "display_name": "DJ Hussey",
+    "full_name": "David Hussey",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fdcb08c2": {
+    "display_name": "A Uniyal",
+    "full_name": "Amit Uniyal",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fdedb37c": {
+    "display_name": "SM Katich",
+    "full_name": "Simon Katich",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fdf7491e": {
+    "display_name": "IC Porel",
+    "full_name": "Ishan Porel",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fe11caa6": {
+    "display_name": "WP Saha",
+    "full_name": "Wriddhiman Saha",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fe366f34": {
+    "display_name": "C Connolly",
+    "full_name": "Cooper Connolly",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fe763256": {
+    "display_name": "Y Venugopal Rao",
+    "full_name": "Yalaka Venugopal Rao",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fe93fd9d": {
+    "display_name": "RA Jadeja",
+    "full_name": "Ravindra Jadeja",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fef92afc": {
+    "display_name": "SC Kuggeleijn",
+    "full_name": "Scott Kuggeleijn",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ff077124": {
+    "display_name": "Kamran Akmal",
+    "full_name": "Kamran Akmal",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  },
+  "ff1e12a0": {
+    "display_name": "AJ Turner",
+    "full_name": "Ashton Turner",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ff1e68fa": {
+    "display_name": "B Indrajith",
+    "full_name": "Baba Indrajith",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "ffe699c0": {
+    "display_name": "CJ Jordan",
+    "full_name": "Chris Jordan",
+    "identity_status": "verified_full_name",
+    "identity_source": "wikidata_cricsheet_register"
+  },
+  "fffa744b": {
+    "display_name": "Naman Dhir",
+    "full_name": "Naman Dhir",
+    "identity_status": "display_name_only",
+    "identity_source": "cricsheet_match_data"
+  }
+}

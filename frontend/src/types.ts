@@ -1,16 +1,32 @@
 export interface StatusResponse {
   status: string;
-  database_mode: 'postgresql' | 'sqlite' | 'unknown';
+  api_version?: string;
+  database_mode: 'postgresql' | 'sqlite' | 'unknown' | 'error';
   database_message: string;
   row_counts: Record<string, number>;
+}
+
+export interface AboutDatasetResponse {
+  dataset_version: string;
+  date_range: { start: string; end: string };
+  counts: Record<string, number>;
+  identity_summary: {
+    status_counts: Record<string, number>;
+    duplicate_display_names: Array<{ display_name: string; count: number }>;
+    raw_only_non_participants: Array<{ player_name: string; source_player_id: string }>;
+  };
+  methodology: string[];
+  sources: string[];
 }
 
 export interface DashboardSummary {
   total_matches: number;
   total_players: number;
+  global_total_players?: number;
   total_deliveries: number;
   total_seasons: number;
   available_seasons: string[];
+  available_teams?: string[];
   total_wins: number;
 }
 
@@ -30,8 +46,10 @@ export interface DashboardCharts {
 }
 
 export interface DashboardResponse {
+  filters_applied?: { season: string; team: string };
   summary: DashboardSummary;
   charts: DashboardCharts;
+  chart_scopes?: Record<string, string>;
 }
 
 export interface SeasonInfo {
@@ -50,14 +68,17 @@ export interface Match {
   team1: string;
   team2: string;
   venue: string;
-  city: string;
-  toss_winner: string;
-  toss_decision: string;
-  winner: string;
-  result: string;
+  canonical_venue?: string;
+  city: string | null;
+  toss_winner: string | null;
+  toss_decision: string | null;
+  winner: string | null;
+  result: string | null;
   result_margin: number | null;
   method: string | null;
   player_of_match: string | null;
+  result_category?: 'win' | 'interrupted_win' | 'tie' | 'super_over' | 'no_result';
+  result_label?: string;
 }
 
 export interface MatchesListResponse {
@@ -68,29 +89,78 @@ export interface MatchesListResponse {
   data: Match[];
 }
 
+export interface ScorecardBattingRow {
+  batter: string;
+  batting_team: string;
+  runs: number;
+  balls: number;
+  fours: number;
+  sixes: number;
+  dots: number;
+  strike_rate: number | null;
+  dismissal: string;
+}
+
+export interface ScorecardBowlingRow {
+  bowler: string;
+  runs_conceded: number;
+  legal_balls: number;
+  overs: string;
+  wickets: number;
+  economy: number | null;
+  wides: number;
+  noballs: number;
+  dots: number;
+}
+
+export interface FallOfWicket {
+  wicket_no: number;
+  score: number;
+  over: string;
+  player_out: string;
+  dismissal: string;
+}
+
+export interface InningsScorecard {
+  innings_no: number;
+  is_super_over: boolean;
+  batting_team: string;
+  total_runs: number;
+  wickets: number;
+  overs: string;
+  run_rate: number | null;
+  extras_breakdown: Record<string, number>;
+  batting: ScorecardBattingRow[];
+  bowling: ScorecardBowlingRow[];
+  fall_of_wickets: FallOfWicket[];
+  over_progression: Array<{ over: number; runs: number; wickets: number; cumulative_runs: number }>;
+}
+
 export interface MatchDetailResponse {
   match: Match;
   innings: Array<{
     innings_no: number;
+    is_super_over?: boolean;
     batting_team: string;
     batter_runs: number;
     extra_runs: number;
     total_runs: number;
+    wickets?: number;
+    legal_balls?: number;
     total_deliveries: number;
+    overs?: string;
+    run_rate?: number | null;
+    extras_breakdown?: Record<string, number>;
   }>;
-  top_batters: Array<{
-    batter: string;
-    batting_team: string;
-    runs: number;
-    balls: number;
-    fours: number;
-    sixes: number;
-  }>;
-  top_bowlers: Array<{
-    bowler: string;
-    runs_conceded: number;
-    legal_balls: number;
-    wickets: number;
+  top_batters: ScorecardBattingRow[];
+  top_bowlers: ScorecardBowlingRow[];
+  scorecard?: InningsScorecard[];
+  progression_chart?: Array<{
+    over: number;
+    inn1_runs?: number;
+    inn1_team?: string;
+    inn2_runs?: number;
+    inn2_team?: string;
   }>;
 }
 
@@ -98,6 +168,8 @@ export interface Player {
   player_id: string;
   display_name: string;
   full_name?: string;
+  identity_status?: string;
+  identity_source?: string;
   alias_count: number;
   matches_seen: number;
   registry_names: string;
@@ -141,6 +213,7 @@ export interface BowlingSeasonStat {
   innings: number;
   legal_balls: number;
   overs: number;
+  overs_display?: string;
   runs_conceded: number;
   wickets: number;
   economy: number | null;
@@ -151,12 +224,34 @@ export interface BowlingSeasonStat {
 export interface PlayerPhaseAnalysis {
   powerplay_runs: number;
   powerplay_balls: number;
-  powerplay_sr: number;
+  powerplay_sr: number | null;
+  powerplay_wickets?: number;
+  powerplay_economy?: number | null;
+  middle_runs?: number;
+  middle_balls?: number;
+  middle_sr?: number | null;
+  middle_wickets?: number;
+  middle_economy?: number | null;
   death_runs: number;
   death_balls: number;
-  death_sr: number;
+  death_sr: number | null;
   death_wickets: number;
-  death_economy: number;
+  death_economy: number | null;
+  dot_ball_pct?: number | null;
+  boundary_pct?: number | null;
+  bowling_dot_ball_pct?: number | null;
+  batting_consistency?: number | null;
+}
+
+export interface PlayerOpponentSplit {
+  opponent: string;
+  matches: number;
+  runs: number;
+  balls: number;
+  strike_rate: number | null;
+  wickets: number;
+  overs: string;
+  economy: number | null;
 }
 
 export interface PlayerProfile {
@@ -174,23 +269,33 @@ export interface PlayerProfile {
     not_outs: number;
     fifties: number;
     hundreds: number;
-    career_average: number;
-    career_strike_rate: number;
+    career_average: number | null;
+    career_strike_rate: number | null;
   };
   career_bowling: {
     matches: number;
     innings: number;
     legal_balls: number;
     total_overs: number;
+    overs_display?: string;
     runs_conceded: number;
     wickets: number;
-    career_economy: number;
-    career_average: number;
-    career_strike_rate: number;
+    career_economy: number | null;
+    career_average: number | null;
+    career_strike_rate: number | null;
   };
   batting_seasons: BattingSeasonStat[];
   bowling_seasons: BowlingSeasonStat[];
+  opponent_splits?: PlayerOpponentSplit[];
   aliases: string[];
+  identity_warning?: string | null;
+}
+
+export interface PlayerComparisonResponse {
+  players: PlayerProfile[];
+  seasons: string[];
+  batting_trend: Array<Record<string, string | number | null>>;
+  bowling_trend: Array<Record<string, string | number | null>>;
 }
 
 export interface TeamOverview {
@@ -224,7 +329,31 @@ export interface TeamProfile {
   overall: TeamOverview;
   seasons: TeamSeasonStat[];
   recent_matches: Match[];
-  top_batters: Array<{ batter: string; player_id: string; total_runs: number; matches: number }>;
+  top_batters: Array<{ batter: string; full_name?: string; total_runs: number; matches: number }>;
+}
+
+export interface VenueStat {
+  venue: string;
+  city: string | null;
+  raw_names: string[];
+  matches: number;
+  avg_first_innings: number | null;
+  highest_score: number | null;
+  lowest_score: number | null;
+  bat_first_wins: number;
+  chasing_wins: number;
+  ties: number;
+  no_results: number;
+}
+
+export interface VenuesResponse {
+  filters_applied: { season: string; team: string; venue: string };
+  available_venues: string[];
+  available_seasons: string[];
+  available_teams: string[];
+  venues: VenueStat[];
+  scoring_trends: Array<{ season: string; matches: number; avg_first_innings: number | null }>;
+  team_performance: Array<{ team: string; matches: number; wins: number; losses: number; no_result_or_tie: number; win_pct: number | null }>;
 }
 
 export interface BattingAnalyticsResponse {
@@ -252,11 +381,13 @@ export interface HeadToHeadResponse {
     total_matches: number;
     team1_wins: number;
     team2_wins: number;
+    ties?: number;
     no_results: number;
+    pure_no_results?: number;
   };
-  season_breakdown: Array<{ season: string; total: number; team1_wins: number; team2_wins: number; no_result: number }>;
+  season_breakdown: Array<{ season: string; total: number; team1_wins: number; team2_wins: number; no_result: number; ties?: number }>;
   highest_individual_score: { batter: string; batting_team: string; runs: number; balls: number } | null;
-  best_bowling_figures: { bowler: string; runs: number; wickets: number } | null;
+  best_bowling_figures: { bowler: string; runs: number; wickets: number; overs?: string } | null;
   matches: Match[];
 }
 
@@ -270,7 +401,9 @@ export interface ValidationCheck {
 
 export interface QualityReportResponse {
   status: string;
-  database_mode: string;
+  dataset_version?: string;
+  data_source?: string;
+  audit_timestamp?: string;
   total_checks: number;
   passed_checks: number;
   failed_checks: number;
@@ -288,24 +421,27 @@ export interface FranchiseMeta {
   secondary_color: string;
   total_budget_cr: number;
   home_venue: string;
+  roster_season?: string;
 }
 
 export interface SquadPlayer {
+  player_id?: string | null;
   player: string;
   full_name?: string;
   role: string;
   is_overseas: boolean;
   price_cr: number;
+  data_available?: boolean;
   career_runs: number;
   career_wickets: number;
-  strike_rate: number;
-  economy: number;
+  strike_rate: number | null;
+  economy: number | null;
   fours: number;
   sixes: number;
   player_of_match_awards: number;
-  pp_sr: number;
-  death_sr: number;
-  death_econ: number;
+  pp_sr: number | null;
+  death_sr: number | null;
+  death_econ: number | null;
   forte: string;
   impact_score: number;
   fair_value_cr: number;
@@ -313,6 +449,7 @@ export interface SquadPlayer {
   roi_status: string;
   roi_color: string;
   radar_skills: Array<{ subject: string; score: number }>;
+  is_provisional?: boolean;
 }
 
 export interface TradeRecommendation {
@@ -333,12 +470,14 @@ export interface AuctionTeamProfileResponse {
     id: string;
     captain: string;
     home_venue: string;
+    roster_season?: string;
     primary_color: string;
     secondary_color: string;
     total_budget_cr: number;
     total_spent_cr: number;
     remaining_purse_cr: number;
     squad_size: number;
+    max_squad_size?: number;
     overseas_count: number;
     max_overseas: number;
   };
@@ -348,6 +487,7 @@ export interface AuctionTeamProfileResponse {
   impact_player_sub: SquadPlayer | null;
   team_deficits: string[];
   recommended_trades: TradeRecommendation[];
+  data_disclaimer?: string;
   valuation_formula: {
     formula_name: string;
     impact_equation: string;
@@ -362,18 +502,23 @@ export interface TradeSimulationRequest {
   give_player: string;
   get_player: string;
   cash_cr?: number;
+  current_purse_cr?: number;
+  existing_players?: string[];
 }
 
 export interface TradeSimulationResponse {
   valid: boolean;
   team_name: string;
+  is_hypothetical?: boolean;
   give_player: {
+    player_id?: string | null;
     player: string;
     full_name: string;
     cost_cr: number;
     impact_score: number;
   };
   get_player: {
+    player_id?: string | null;
     player: string;
     full_name: string;
     estimated_valuation_cr: number;
@@ -381,8 +526,9 @@ export interface TradeSimulationResponse {
     forte: string;
     career_runs: number;
     career_wickets: number;
-    strike_rate: number;
-    economy: number;
+    strike_rate: number | null;
+    economy: number | null;
+    data_available?: boolean;
   };
   cash_adjustment_cr: number;
   current_purse_cr: number;
@@ -397,9 +543,14 @@ export interface BidEvaluationRequest {
   bid_cr: number;
   role?: string;
   is_overseas?: boolean;
+  current_purse_cr?: number;
+  current_squad_size?: number;
+  current_overseas_count?: number;
+  existing_player_ids?: string[];
 }
 
 export interface BidEvaluationResponse {
+  player_id?: string | null;
   player: string;
   full_name: string;
   role: string;
@@ -411,9 +562,25 @@ export interface BidEvaluationResponse {
   roi_color: string;
   impact_score: number;
   forte: string;
+  data_available?: boolean;
+  career_runs?: number;
+  career_wickets?: number;
+  strike_rate?: number | null;
+  economy?: number | null;
+  fours?: number;
+  sixes?: number;
+  player_of_match_awards?: number;
+  pp_sr?: number | null;
+  death_sr?: number | null;
+  death_econ?: number | null;
+  radar_skills?: Array<{ subject: string; score: number }>;
+  is_duplicate?: boolean;
   is_affordable: boolean;
-  new_remaining_purse_cr: number;
+  squad_slot_available?: boolean;
   overseas_allowed: boolean;
+  can_acquire?: boolean;
+  violations?: string[];
+  new_remaining_purse_cr: number;
   squad_slots_remaining: number;
   verdict: string;
 }

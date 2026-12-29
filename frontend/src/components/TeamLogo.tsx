@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
-// Reusable logo mapping for all 19 distinct IPL team identities
 const TEAM_LOGO_MAP: Record<string, string> = {
   'Chennai Super Kings': '/logos/chennai_super_kings.png',
   'Deccan Chargers': '/logos/deccan_chargers.png',
@@ -23,7 +22,6 @@ const TEAM_LOGO_MAP: Record<string, string> = {
   'Sunrisers Hyderabad': '/logos/sunrisers_hyderabad.png',
 };
 
-// Colors for fallback initials badge
 const TEAM_COLOR_MAP: Record<string, string> = {
   'Chennai Super Kings': 'bg-amber-500 text-slate-900',
   'Mumbai Indians': 'bg-sky-600 text-white',
@@ -47,7 +45,7 @@ const TEAM_COLOR_MAP: Record<string, string> = {
 };
 
 interface TeamLogoProps {
-  teamName: string;
+  teamName?: string | null;
   size?: 'sm' | 'md' | 'lg' | 'xl';
   className?: string;
 }
@@ -59,6 +57,11 @@ export const TeamLogo: React.FC<TeamLogoProps> = ({
 }) => {
   const [failed, setFailed] = useState(false);
 
+  // Reset image failure state whenever teamName changes
+  useEffect(() => {
+    setFailed(false);
+  }, [teamName]);
+
   const sizeClasses = {
     sm: 'w-6 h-6 text-[10px]',
     md: 'w-8 h-8 text-xs',
@@ -66,12 +69,23 @@ export const TeamLogo: React.FC<TeamLogoProps> = ({
     xl: 'w-16 h-16 text-base',
   }[size];
 
-  const logoUrl = TEAM_LOGO_MAP[teamName];
-  const colorClass = TEAM_COLOR_MAP[teamName] || 'bg-slate-700 text-white';
+  const safeName = (teamName || '').trim();
+  if (!safeName) {
+    return (
+      <div
+        className={`inline-flex items-center justify-center font-black rounded-xl border border-slate-300/30 bg-slate-500/20 text-slate-400 shrink-0 ${sizeClasses} ${className}`}
+        title="No team"
+      >
+        —
+      </div>
+    );
+  }
 
-  // Get initials for fallback badge
-  const initials = teamName
-    .split(' ')
+  const logoUrl = TEAM_LOGO_MAP[safeName];
+  const colorClass = TEAM_COLOR_MAP[safeName] || 'bg-slate-700 text-white';
+
+  const initials = safeName
+    .split(/\s+/)
     .map((word) => word[0])
     .join('')
     .substring(0, 3)
@@ -81,7 +95,7 @@ export const TeamLogo: React.FC<TeamLogoProps> = ({
     return (
       <div
         className={`inline-flex items-center justify-center font-black rounded-xl shadow-xs border border-white/20 shrink-0 ${sizeClasses} ${colorClass} ${className}`}
-        title={teamName}
+        title={safeName}
       >
         {initials}
       </div>
@@ -91,7 +105,7 @@ export const TeamLogo: React.FC<TeamLogoProps> = ({
   return (
     <img
       src={logoUrl}
-      alt={`${teamName} Logo`}
+      alt={`${safeName} Logo`}
       onError={() => setFailed(true)}
       className={`inline-block object-contain shrink-0 transition-transform ${sizeClasses} ${className}`}
       loading="lazy"
