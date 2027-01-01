@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { AlertTriangle, Camera, Clock, Download, ExternalLink, Flame, GitCompareArrows, Search, Target, Users, Zap } from 'lucide-react';
+import { AlertTriangle, Clock, Download, ExternalLink, Flame, GitCompareArrows, Info, Search, Target, Users, Zap } from 'lucide-react';
 import { fetchPlayerProfile, fetchPlayers, fetchSeasons } from '../services/api';
 import type { PlayerProfile, PlayersListResponse, SeasonInfo } from '../types';
 import { Pagination } from '../components/Pagination';
@@ -38,6 +38,7 @@ export const PlayersPage: React.FC<{ onCompare?: () => void }> = ({ onCompare })
   const [profile, setProfile] = useState<PlayerProfile | null>(null);
   const [profileLoading, setProfileLoading] = useState(false);
   const [profileError, setProfileError] = useState<string | null>(null);
+  const [showPhotoCredit, setShowPhotoCredit] = useState(false);
 
   const listReqId = useRef(0);
   const profileAbortRef = useRef<AbortController | null>(null);
@@ -98,6 +99,7 @@ export const PlayersPage: React.FC<{ onCompare?: () => void }> = ({ onCompare })
     setSelectedPlayerId(playerId);
     setProfile(null); // Clear stale profile immediately
     setProfileError(null);
+    setShowPhotoCredit(false);
     setProfileLoading(true);
     try {
       const res = await fetchPlayerProfile(playerId, controller.signal);
@@ -116,6 +118,7 @@ export const PlayersPage: React.FC<{ onCompare?: () => void }> = ({ onCompare })
     setSelectedPlayerId(null);
     setProfile(null);
     setProfileError(null);
+    setShowPhotoCredit(false);
   };
 
   const resetFilters = () => {
@@ -323,83 +326,82 @@ export const PlayersPage: React.FC<{ onCompare?: () => void }> = ({ onCompare })
           <ErrorMessage message={profileError} onRetry={() => selectedPlayerId && openPlayerProfile(selectedPlayerId)} />
         ) : profile ? (
           <div className="space-y-6">
-            {/* Larger Verified Player Photo & Accessible Image Attribution */}
+            {/* Larger Verified Player Photo (credits accessible via discreet toggle) */}
             {(() => {
               const imgMeta = getPlayerImageEntry(profile.player.player_id);
+              const hasVerifiedPhoto = imgMeta?.verification_status === 'verified' && Boolean(imgMeta.image_url);
+              const photoCreditsId = `player-photo-credits-${profile.player.player_id}`;
               return (
-                <div className="flex flex-col sm:flex-row sm:items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-white/[0.08]">
-                  <PlayerAvatar
-                    playerId={profile.player.player_id}
-                    name={profile.player.full_name || profile.player.display_name}
-                    size="modal"
-                  />
-                  <div className="min-w-0 flex-1 space-y-1">
-                    <div className="text-sm font-bold font-heading text-slate-900 dark:text-white">
-                      {profile.player.full_name || profile.player.display_name}
+                <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-white/[0.08]">
+                  <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+                    <PlayerAvatar
+                      playerId={profile.player.player_id}
+                      name={profile.player.full_name || profile.player.display_name}
+                      size="modal"
+                    />
+                    <div className="min-w-0 flex-1 flex items-center justify-between gap-2">
+                      <div className="text-sm font-bold font-heading text-slate-900 dark:text-white truncate">
+                        {profile.player.full_name || profile.player.display_name}
+                      </div>
+                      {hasVerifiedPhoto && (
+                        <button
+                          type="button"
+                          onClick={() => setShowPhotoCredit((prev) => !prev)}
+                          aria-label="Image credits"
+                          aria-expanded={showPhotoCredit}
+                          aria-controls={photoCreditsId}
+                          title="Image credits"
+                          className="p-1.5 rounded-full text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-200/60 dark:hover:bg-slate-700/60 transition-colors shrink-0 cursor-pointer"
+                        >
+                          <Info className="w-3.5 h-3.5" />
+                        </button>
+                      )}
                     </div>
-                    {imgMeta?.verification_status === 'verified' && imgMeta.image_url ? (
-                      <div className="text-[11px] text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1">
-                        <span className="inline-flex items-center gap-1">
-                          <Camera className="w-3 h-3 text-[#FB542B]" />
-                          <span>Photo: {imgMeta.photographer || 'Wikimedia Commons contributor'}</span>
-                        </span>
-                        {imgMeta.license && (
-                          imgMeta.license_url ? (
-                            <a
-                              href={imgMeta.license_url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="underline hover:text-[#FB542B]"
-                            >
-                              {imgMeta.license}
-                            </a>
-                          ) : (
-                            <span>({imgMeta.license})</span>
-                          )
-                        )}
-                        {imgMeta.source_file_url && (
-                          <a
-                            href={imgMeta.source_file_url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-0.5 text-[#434FCF] dark:text-indigo-300 hover:underline"
-                          >
-                            <span>Wikimedia</span>
-                            <ExternalLink className="w-2.5 h-2.5" />
-                          </a>
-                        )}
-                        {imgMeta.wikipedia_url && (
-                          <a
-                            href={imgMeta.wikipedia_url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-0.5 text-[#434FCF] dark:text-indigo-300 hover:underline"
-                          >
-                            <span>Wikipedia</span>
-                            <ExternalLink className="w-2.5 h-2.5" />
-                          </a>
-                        )}
-                      </div>
-                    ) : (
-                      <div className="text-[11px] text-slate-400">
-                        Verified photo {imgMeta?.verification_status === 'needs_review' ? 'pending identity review' : imgMeta?.verification_status === 'ambiguous' ? 'withheld (ambiguous match)' : 'unavailable'} — showing initials avatar.
-                        {imgMeta?.wikipedia_url && (
-                          <>
-                            {' '}
-                            <a
-                              href={imgMeta.wikipedia_url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center gap-0.5 text-[#434FCF] dark:text-indigo-300 hover:underline"
-                            >
-                              <span>Wikipedia</span>
-                              <ExternalLink className="w-2.5 h-2.5" />
-                            </a>
-                          </>
-                        )}
-                      </div>
-                    )}
                   </div>
+                  {hasVerifiedPhoto && imgMeta && showPhotoCredit && (
+                    <div
+                      id={photoCreditsId}
+                      className="mt-3 pt-3 border-t border-slate-200/80 dark:border-white/[0.08] text-[11px] text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1"
+                    >
+                      <span>Photo: {imgMeta.photographer || 'Wikimedia Commons contributor'}</span>
+                      {imgMeta.license && (
+                        imgMeta.license_url ? (
+                          <a
+                            href={imgMeta.license_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline hover:text-[#FB542B]"
+                          >
+                            {imgMeta.license}
+                          </a>
+                        ) : (
+                          <span>({imgMeta.license})</span>
+                        )
+                      )}
+                      {imgMeta.source_file_url && (
+                        <a
+                          href={imgMeta.source_file_url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-0.5 text-[#434FCF] dark:text-indigo-300 hover:underline"
+                        >
+                          <span>Wikimedia</span>
+                          <ExternalLink className="w-2.5 h-2.5" />
+                        </a>
+                      )}
+                      {imgMeta.wikipedia_url && (
+                        <a
+                          href={imgMeta.wikipedia_url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-0.5 text-[#434FCF] dark:text-indigo-300 hover:underline"
+                        >
+                          <span>Wikipedia</span>
+                          <ExternalLink className="w-2.5 h-2.5" />
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
               );
             })()}
